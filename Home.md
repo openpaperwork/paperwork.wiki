@@ -5,5 +5,5 @@
 
 ### For developers
 
-* [Coding rules](Coding-rules)
-* [Branches](Branches)
+* [Coding rules](wiki/Coding-rules)
+* [Branches](wiki/Branches)

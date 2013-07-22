@@ -1,6 +1,6 @@
 Your problems or your questions may interest other people. Please, **do not contact me by private message**. Please use the mailing-list or the bug tracker. 
 
-### Mailing-list
+### Mailing list
 
 [paperwork-gui@googlegroups.com](https://groups.google.com/d/forum/paperwork-gui)
 
@@ -11,7 +11,7 @@ This is the place to go if:
 Please write your emails **in English**.
 
 
-### Bug tracker
+### Bug trackers
 
 * [https://github.com/jflesch/paperwork/issues](Paperwork's bug tracker)
 * [https://github.com/jflesch/pyinsane/issues](Pyinsane's bug tracker)

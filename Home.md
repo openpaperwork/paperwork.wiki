@@ -1,8 +1,8 @@
-# For users
+## For users
 
 * [Readme](https://github.com/jflesch/paperwork#readme)
 
 
-# For developers
+## For developers
 
 * [Branches](Branches)

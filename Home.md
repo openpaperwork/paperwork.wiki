@@ -6,4 +6,5 @@
 ### For developers
 
 * [Coding rules](wiki/Coding-rules)
+* [Debug](wiki/Debug)
 * [Branches](wiki/Branches)

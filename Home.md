@@ -1,7 +1,7 @@
 ### For users
 
 * [Readme](https://github.com/jflesch/paperwork#readme)
-* [Contact](https://github.com/jflesch/paperwork#contact)
+* [Contact](wiki/Contact)
 
 
 ### For developers

@@ -8,7 +8,7 @@ This is the place to go if:
 * you have any questions regarding Paperwork, Pyocr, or Pyinsane
 * you want to discuss a new functionality for Paperwork, Pyocr or Pyinsane
 
-Please write your emails in English.
+Please write your emails **in English**.
 
 
 ### Bug tracker

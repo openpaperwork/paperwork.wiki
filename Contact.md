@@ -1,4 +1,4 @@
-Your problems or your questions may interest other people, so please, **do not contact me by private message**. Please use the mailing-list or the bug tracker. 
+Your problems or your questions may interest other people. Please, **do not contact me by private message**. Please use the mailing-list or the bug tracker. 
 
 ### Mailing-list
 

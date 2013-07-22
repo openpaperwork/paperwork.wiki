@@ -5,4 +5,5 @@
 
 ### For developers
 
+* [Coding rules](Coding-rules)
 * [Branches](Branches)

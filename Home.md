@@ -8,3 +8,6 @@
 * [Coding rules](wiki/Coding-rules)
 * [Debug](wiki/Debug)
 * [Branches](wiki/Branches)
+* [Work directory organization](wiki/Workdir)
+* [Hacking guide](wiki/Hacking-guide)
+* [Tips](wiki/Tips)

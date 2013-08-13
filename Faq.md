@@ -20,7 +20,7 @@ By default:
 * Index : ~/.local/share/paperwork
 * Documents : ~/papers
 
-The index is always updated according based on the documents. The modification time of each file is used to detected changes on the documents when Paperwork starts.
+The index is always updated according based on the documents. When Paperwork starts, the modification time of each file is used to detecte changes on the documents.
 
 
 ### How are the documents stored ?

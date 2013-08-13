@@ -1,6 +1,7 @@
 ### For users
 
 * [Readme](https://github.com/jflesch/paperwork#readme)
+* [FAQ/Tips](wiki/FAQ)
 * [Contact](wiki/Contact)
 
 

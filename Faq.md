@@ -5,7 +5,7 @@
 3. Page orientation detection will be disabled (dependant on the OCR), so you may have to fix it manually
 4. Application Menu (or menu "Document" in 0.1) -> "Advanded" -> "Redo OCR on all the documents"
 
-### How to import many PDF in one shot ?
+### How to import many PDF documents in one shot ?
 
 1. Create a directory
 2. Put all your PDFs in it (no sub-directory)

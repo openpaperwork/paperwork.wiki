@@ -26,3 +26,16 @@ The index is always updated according based on the documents. When Paperwork sta
 ### How are the documents stored ?
 
 See the page describing the [work directory organisation](https://github.com/jflesch/paperwork/wiki/Work-directory-organization)
+
+
+### How to uninstall Paperwork ?
+
+If you installed Paperwork manually:
+
+    sudo pip uninstall paperwork
+    sudo pip uninstall pyocr
+    sudo pip uninstall pyinsane
+
+(it's python-pip on some systems)
+
+Note that there are other dependencies installed with Paperwork. However, python-pip can't detect and remove automatically unused dependencies. This is why you should use your distribution package(s) if possible.

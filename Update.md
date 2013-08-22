@@ -1,4 +1,4 @@
-### v0.1 to v0.2
+### v0.1 (stable) to v0.2 (unstable)
 
 #### Debian/Ubuntu/whatever
 

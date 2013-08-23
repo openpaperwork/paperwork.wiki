@@ -13,9 +13,9 @@ Please write your emails **in English**.
 
 ### Bug trackers
 
-* [https://github.com/jflesch/paperwork/issues](Paperwork's bug tracker)
-* [https://github.com/jflesch/pyinsane/issues](Pyinsane's bug tracker)
-* [https://github.com/jflesch/pyocr/issues](PyOcr's bug tracker)
+* [Paperwork's bug tracker](https://github.com/jflesch/paperwork/issues)
+* [Pyinsane's bug tracker](https://github.com/jflesch/pyinsane/issues)
+* [PyOcr's bug tracker](https://github.com/jflesch/pyocr/issues)
 
 This is the place to go if Paperwork (or Pyinsane or PyOcr) doesn't act as expected. This includes if:
 * Uncatched exception

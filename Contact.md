@@ -38,4 +38,4 @@ Here is some information usually useful in a good bug report:
 * How did you install Paperwork ? (virtualenv / setup.py / distribution package)
 * What GNU/Linux distribution are you using ?
 
-Additionally, the logging output of Paperwork may be useful.
+Additionally, the output of Paperwork in a terminal may be useful.

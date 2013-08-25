@@ -7,6 +7,8 @@ Your problems or your questions may interest other people. Please, **do not cont
 This is the place to go if:
 * you have any questions regarding Paperwork, Pyocr, or Pyinsane
 * you want to discuss a new functionality for Paperwork, Pyocr or Pyinsane
+* stay up-to-date regarding major changes on Paperwork (dependencies, etc)
+* get the release announcements first hand
 
 Please write your emails **in English**.
 

@@ -8,3 +8,10 @@
     $ cd paperwork
     $ git checkout unstable
     $ sudo python ./setup.py install
+
+### old unstable to latest unstable
+
+    $ cd paperwork
+    $ git pull
+    $ sudo python ./setup.py install
+

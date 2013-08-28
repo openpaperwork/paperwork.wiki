@@ -13,4 +13,4 @@
 * [Branches](wiki/Branches)
 * [Work directory organization](wiki/Work-directory-organization)
 * [Hacking guide](wiki/Hacking-guide)
-* [Tips](wiki/Dev-Tips)
+* [Dev Tips](wiki/Dev-Tips)

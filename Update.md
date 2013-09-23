@@ -4,7 +4,7 @@ Note that the dependency list evolve. So if you decide to use the unstable branc
 
 #### Debian/Ubuntu/whatever
 
-    $ sudo apt-get install zlib1g-dev libjpeg-dev libblas-dev libatlas-dev liblapack-dev gfortran g++
+    $ sudo apt-get install zlib1g-dev libjpeg-dev libblas-dev libatlas-dev liblapack-dev gfortran g++ cython
     $ sudo pip install numpy scikit-learn
     $ git clone https://github.com/jflesch/paperwork.git
     $ cd paperwork

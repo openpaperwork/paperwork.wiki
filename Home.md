@@ -11,6 +11,7 @@
 * [Coding rules](wiki/Coding-rules)
 * [Debug](wiki/Debug)
 * [Branches](wiki/Branches)
+* [Versions](wiki/Versions)
 * [Work directory organization](wiki/Work-directory-organization)
 * [Hacking guide](wiki/Hacking-guide)
 * [Dev Tips](wiki/Dev-Tips)

@@ -23,7 +23,7 @@ smooth, but unfortunately, a lot of Paperwork dependencies are not
 thread-safe. For instance, libpoppler is not thread-safe at all.
 
 A job scheduling mechanism has been implemented (see
-src/paperwork/frontend/jobs.py):
+src/paperwork/frontend/jobs.py). The idea here is to run most of the jobs in the same thread (whenever possible).
 
 Each Job represents ... well, a job to do. Some jobs can be stopped and resumed
 later (for instance JobDocThumbnailer).

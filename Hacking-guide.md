@@ -30,10 +30,7 @@ later (for instance JobDocThumbnailer).
 
 JobFactories instanciate Jobs. They are also used to keep the job recognizable.
 
-Each JobScheduler represent a thread. It accepts jobs (using the method
-schedule()). The job with the higher priority is run first. If the job
-added to the scheduler has an higher priority than the active one,
-the scheduler will *try* to stop the active one and run it back later.
+Jobs are passed to JobSchedulers. There is one execution thread by JobScheduler. They accept jobs using the method schedule(). The job with the higher priority is run first. If the job added to the scheduler has an higher priority than the active one, the scheduler will *try* to stop the active one and run it back later.
 
 Jobs can be cancelled (assuming they are stoppable or not active yet). A single
 job can be cancelled, or all the jobs from a given factory.

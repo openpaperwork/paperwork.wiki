@@ -4,3 +4,5 @@ Permanent branch:
 Semi-permanent branches:
 * testing : the next version of Paperwork, during its testing phase. No new feature is allowed. Only bugfix.
 * unstable : where new functionalities go.
+
+Bugfixes go in the branch unstable and testing before going in the branch stable.

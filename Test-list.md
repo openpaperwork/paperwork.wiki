@@ -1,4 +1,4 @@
-## Settings
+### Settings
 
 <table>
   <tr>
@@ -98,7 +98,7 @@
 </table>
 
 
-## Document viewing
+### Document viewing
 
 <table>
   <tr>
@@ -108,7 +108,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
-  </tr>
+  </
 
 <tr>
   <td>Zoom level:

@@ -87,9 +87,13 @@
   </td>
 </tr>
 
-- Select OCR + french + 4 angles:
-  To check: When "Apply" is clicked, the configuration is updated with the new
-            OCR settings
+<tr>
+  <td>Select OCR + french + 4 angles:
+    <ul>
+      <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
+    </ul>
+  </td>
+</tr>
 
 
 </table>

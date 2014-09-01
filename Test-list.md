@@ -34,4 +34,37 @@
   </td>
 </tr>
 
+<tr>
+  <td>Calibration:
+    <ul>
+      <li>To check: Handles can be moved</li>
+      <li>To check: Zoom settings works</li>
+      <li>To check: Clicking outside of an handle change the zoom level (ajusted --> 1.0 --> adjusted --> ...)</li>
+      <li>To check: When "Apply" is clicked, the configuration is updated with the new settings</li>
+    </ul>
+  </td>
+</tr>
+ 
+- Select another scanner
+  To check: The available resolution list must be reloaded
+  To check: The calibration scan must be done using the correct scanner
+  To check: When "Apply" is clicked, the configuration is updated with the
+            selected scanner
+- Select another resolution
+  To check: When "Apply" is clicked, the configuration is updated with the new
+            resolution
+- Disable OCR:
+  To check: When "Apply" is clicked, the configuration is updated with the new
+            OCR setting
+- Select OCR + german + 2 angles:
+  To check: When "Apply" is clicked, the configuration is updated with the new
+            OCR settings
+- Select OCR + french + 2 angles:
+  To check: When "Apply" is clicked, the configuration is updated with the new
+            OCR settings
+- Select OCR + french + 4 angles:
+  To check: When "Apply" is clicked, the configuration is updated with the new
+            OCR settings
+
+
 </table>

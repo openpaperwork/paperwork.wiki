@@ -15,3 +15,4 @@
 * [Work directory organization](wiki/Work-directory-organization)
 * [Hacking guide](wiki/Hacking-guide)
 * [Dev Tips](wiki/Dev-Tips)
+* [Test list](wiki/Test-list)

@@ -44,24 +44,49 @@
     </ul>
   </td>
 </tr>
- 
-- Select another scanner
-  To check: The available resolution list must be reloaded
-  To check: The calibration scan must be done using the correct scanner
-  To check: When "Apply" is clicked, the configuration is updated with the
-            selected scanner
-- Select another resolution
-  To check: When "Apply" is clicked, the configuration is updated with the new
-            resolution
-- Disable OCR:
-  To check: When "Apply" is clicked, the configuration is updated with the new
-            OCR setting
-- Select OCR + german + 2 angles:
-  To check: When "Apply" is clicked, the configuration is updated with the new
-            OCR settings
-- Select OCR + french + 2 angles:
-  To check: When "Apply" is clicked, the configuration is updated with the new
-            OCR settings
+
+<tr>
+  <td>Select another scanner:
+    <ul>
+      <li>To check: The available resolution list must be reloaded</li>
+      <li>To check: The calibration scan must be done using the correct scanner</li>
+      <li>To check: When "Apply" is clicked, the configuration is updated with the selected scanner</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Select another resolution:
+    <ul>
+      <li>To check: When "Apply" is clicked, the configuration is updated with the new resolution</li>
+    </ul>
+   </td>
+</tr>
+
+<tr>
+  <td>Disable OCR:
+    <ul>
+      <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR setting</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Select OCR + german + 2 angles:
+    <ul>
+      <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Select OCR + french + 2 angles:
+    <ul>
+      <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
+    </ul>
+  </td>
+</tr>
+
 - Select OCR + french + 4 angles:
   To check: When "Apply" is clicked, the configuration is updated with the new
             OCR settings

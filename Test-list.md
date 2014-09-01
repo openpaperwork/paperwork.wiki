@@ -95,5 +95,85 @@
   </td>
 </tr>
 
+</table>
+
+
+## Document viewing
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+<tr>
+  <td>Zoom level:
+    <ul>
+      <li>To check: zoom level must be saved when Paperwork stops and restored when Paperwork (re)start</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Sorting:
+    <ul>
+      <li>To check: sorting must be saved when Paperwork stops and restored when Paperwork (re)start</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Click on a document:
+    <ul>
+      <li>To check: Document is selected</li>
+      <li>To check: Page list is updated</li>
+      <li>To check: First page is loaded and then displayed</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Click on a page:
+    <ul>
+      <li>To check: The page is selected in the page list</li>
+      <li>To check: The page is loaded and then displayed (--> scrolled to the page)</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Scrolling:
+    <ul>
+      <li>To check: On scrolling, page are loaded as they are displayed</li>
+      <li>To check: Page are correctly selected in the page list</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Keyword highlighting:
+    <ul>
+      <li>To check: Words below mouse cursor are highlighted</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Advanced settings --> highlight all keywords:
+    <ul>
+      <li>To check: All the keywords are highlighted</li>
+      <li>To check: When opening another document, keywords are still highlighted</li>
+    </ul>
+  </td>
+</tr>
+
+<tr>
+  <td>Windows resizing
+  </td>
+</tr>
 
 </table>

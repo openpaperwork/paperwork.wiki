@@ -6,7 +6,7 @@
     <th>Version</th>
   </tr>
   <tr>
-    <th>Test</th>
+    <th>Tests</th>
     <th>0.2</th>
   </tr>
 

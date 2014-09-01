@@ -177,3 +177,118 @@
 </tr>
 
 </table>
+
+
+### Search
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+</table>
+
+
+### Single scan
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+</table>
+
+
+### Multiple scans
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+</table>
+
+
+### Document editing
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+<tr>
+  <td>Drag&amp;Drop: Moving pages inside a document
+  </td>
+</tr>
+
+<tr>
+  <td>Drag&amp;Drop: Moving pages from a document to another
+  </td>
+</tr>
+
+</table>
+
+
+### Redo OCR
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+</table>
+
+
+### Printing
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+</table>
+
+
+### Export
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+</table>

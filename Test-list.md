@@ -15,12 +15,14 @@
   <td>When the dialog opens:<br/>
   To check: scanners correctly detected
   </td>
+  <td>TODO</td>
 </tr>
 
 
 <tr>
   <td>Changing work directory:<br/>
   To check: When "Apply" is clicked, the new directory must be taken into account</td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -32,6 +34,7 @@
       <li>To check: Once the scan is done, the previous calibration settings are displayed</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -43,6 +46,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new settings</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -53,6 +57,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the selected scanner</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -61,6 +66,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new resolution</li>
     </ul>
    </td>
+   <td>TODO</td>
 </tr>
 
 <tr>
@@ -69,6 +75,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR setting</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -77,6 +84,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -85,6 +93,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -93,6 +102,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 </table>
@@ -116,6 +126,7 @@
       <li>To check: zoom level must be saved when Paperwork stops and restored when Paperwork (re)start</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -124,6 +135,7 @@
       <li>To check: sorting must be saved when Paperwork stops and restored when Paperwork (re)start</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -134,6 +146,7 @@
       <li>To check: First page is loaded and then displayed</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -143,6 +156,7 @@
       <li>To check: The page is loaded and then displayed (--> scrolled to the page)</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -152,6 +166,7 @@
       <li>To check: Page are correctly selected in the page list</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -160,6 +175,7 @@
       <li>To check: Words below mouse cursor are highlighted</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
@@ -169,11 +185,13 @@
       <li>To check: When opening another document, keywords are still highlighted</li>
     </ul>
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
   <td>Windows resizing
   </td>
+  <td>TODO</td>
 </tr>
 
 </table>
@@ -224,6 +242,22 @@
 </table>
 
 
+### Page editing
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+  </tr>
+
+</table>
+
+
+
 ### Document editing
 
 <table>
@@ -239,11 +273,13 @@
 <tr>
   <td>Drag&amp;Drop: Moving pages inside a document
   </td>
+  <td>TODO</td>
 </tr>
 
 <tr>
   <td>Drag&amp;Drop: Moving pages from a document to another
   </td>
+  <td>TODO</td>
 </tr>
 
 </table>

@@ -470,6 +470,16 @@
     <th>0.2</th>
   </tr>
 
+  <tr>
+    <td>Redo OCR on the current document</td>
+    <td>TODO</td>
+  </tr>
+
+  <tr>
+    <td>Redo OCR on all the documents</td>
+    <td>TODO</td>
+  </tr>
+
 </table>
 
 
@@ -483,6 +493,26 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+  </tr>
+
+  <tr>
+    <td>Printing preview of a portrait page(s)</td>
+    <td>TODO</td>
+  </tr>
+
+  <tr>
+    <td>Printing of a portrait page(s)</td>
+    <td>TODO</td>
+  </tr>
+
+  <tr>
+    <td>Printing preview of a landscape page(s)</td>
+    <td>TODO</td>
+  </tr>
+
+  <tr>
+    <td>Printing of a portrait landscape page(s)</td>
+    <td>TODO</td>
   </tr>
 
 </table>

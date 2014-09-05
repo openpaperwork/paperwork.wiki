@@ -530,4 +530,39 @@
     <th>0.2</th>
   </tr>
 
+<tr>
+  <td>Document export: available formats: PDF</td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Document export: changing the quality update the preview</td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Document export: saving</td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Page export: available formats: JPG, PNG</td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Page export: changing the quality update the preview</td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Page export: changing the format update the preview</td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Page export: saving</td>
+  <td>TODO</td>
+</tr>
+
 </table>

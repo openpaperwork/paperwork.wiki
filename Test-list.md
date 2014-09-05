@@ -229,7 +229,6 @@
   <td>TODO</td> 
 </tr>
 
-
 </table>
 
 
@@ -244,6 +243,51 @@
     <th>Tests</th>
     <th>0.2</th>
   </tr>
+
+<tr>
+  <td>Scan animation: Scan is displayed on-the-fly during scanning</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>Scan animation: Red line shows where the scan currently is</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>OCR animation: Page is reduced, display 4 times, and rotated 4 times at different angles</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>OCR animation: Disabled angles are crossed</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>OCR animation: Spinners are displayed on each page orientation</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>OCR animation: Spinners are removed after each OCR process ends</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>OCR animation: When all the OCR processes are done, zoom on the best one</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>End of scan &amp; OCR: The new page is displayed and selected</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>End of scan &amp; OCR: The document is added in the document list and selected</td>
+  <td>TODO</td> 
+</tr>
 
 </table>
 

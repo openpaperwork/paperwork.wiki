@@ -339,6 +339,20 @@
   <td>TODO</td>
 </tr>
 
+<tr>
+  <td>Multiscan dialog: When the scan is started, a thumbnails list is displayed (all gray)</td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Multiscan dialog: While scanning, the thumbnails are updated on-the-fly</td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Multiscan dialog: While running the OCR, a spinner is displayed above the corresponding thumbnail</td>
+  <td>TODO</td>
+</tr>
 
 <tr>
   <td>Main window, for each page: Scan animation: Scan is displayed on-the-fly during scanning</td>

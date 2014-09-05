@@ -414,9 +414,22 @@
     <th>0.2</th>
   </tr>
 
+<tr>
+  <td>Page cutting</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>Page rotation</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>Page cutting + rotation</td>
+  <td>TODO</td> 
+</tr>
+
 </table>
-
-
 
 ### Document editing
 

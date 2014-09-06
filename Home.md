@@ -8,6 +8,7 @@
 
 ### For developers
 
+* [Translating](wiki/Translating)
 * [Coding rules](wiki/Coding-rules)
 * [Debug](wiki/Debug)
 * [Branches](wiki/Branches)

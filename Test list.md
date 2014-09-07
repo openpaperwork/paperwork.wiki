@@ -246,7 +246,7 @@
 
 <tr>
   <td>Ctrl+N switch to "New document"</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
@@ -473,9 +473,9 @@
 </tr>
 
 <tr>
-  <td>Ctrl+e opens the document edit dialog
+  <td>Ctrl+E opens the document edit dialog
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 </table>

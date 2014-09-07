@@ -245,6 +245,11 @@
   </tr>
 
 <tr>
+  <td>Ctrl+N switch to "New document"</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
   <td>Scan animation: Scan is displayed on-the-fly during scanning</td>
   <td>TODO</td> 
 </tr>

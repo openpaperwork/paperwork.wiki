@@ -211,7 +211,7 @@
 
 <tr>
   <td>Ctrl-F: Jump to to the search text field + select the previous search</td>
-  <td>KO</td>
+  <td>OK</td>
 </tr>
 
 <tr>

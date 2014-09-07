@@ -455,6 +455,24 @@
   <td>TODO</td>
 </tr>
 
+<tr>
+  <td>Document edit dialog: changing the date
+  </td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Document edit dialog: adding keywords + finding them by searching
+  </td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Ctrl+e opens the document edit dialog
+  </td>
+  <td>TODO</td>
+</tr>
+
 </table>
 
 

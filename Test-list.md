@@ -420,17 +420,35 @@
   </tr>
 
 <tr>
-  <td>Page cutting</td>
+  <td>Page cutting:
+    <ul>
+      <li>The currently displayed page must be updated</li>
+      <li>The page thumbnail in the page list must be updated</li>
+      <li>The doc thumbnail in the page list must be updated</li>
+    </ul>
+  </td>
+  <td>TODO</td>
+</tr>
+
+<tr>
+  <td>Page rotation:
+    <ul>
+      <li>The currently displayed page must be updated</li>
+      <li>The page thumbnail in the page list must be updated</li>
+      <li>The doc thumbnail in the page list must be updated</li>
+    </ul>
+  </td>
   <td>TODO</td> 
 </tr>
 
 <tr>
-  <td>Page rotation</td>
-  <td>TODO</td> 
-</tr>
-
-<tr>
-  <td>Page cutting + rotation</td>
+  <td>Page cutting + rotation:
+    <ul>
+      <li>The currently displayed page must be updated</li>
+      <li>The page thumbnail in the page list must be updated</li>
+      <li>The doc thumbnail in the page list must be updated</li>
+    </ul>
+  </td>
   <td>TODO</td> 
 </tr>
 

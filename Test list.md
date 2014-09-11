@@ -194,6 +194,16 @@
   <td>TODO</td>
 </tr>
 
+<tr>
+  <td>Predicted labels are displayed in bold</td>
+  <td>TODO</td> 
+</tr>
+
+<tr>
+  <td>Selected labels are checked</td>
+  <td>TODO</td> 
+</tr>
+
 </table>
 
 

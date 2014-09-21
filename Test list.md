@@ -126,7 +126,7 @@
       <li>To check: zoom level must be saved when Paperwork stops and restored when Paperwork (re)start</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -135,7 +135,7 @@
       <li>To check: sorting must be saved when Paperwork stops and restored when Paperwork (re)start</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -146,7 +146,7 @@
       <li>To check: First page is loaded and then displayed</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -156,7 +156,7 @@
       <li>To check: The page is loaded and then displayed (--> scrolled to the page)</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -166,7 +166,7 @@
       <li>To check: Page are correctly selected in the page list</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -175,7 +175,7 @@
       <li>To check: Words below mouse cursor are highlighted</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -185,23 +185,23 @@
       <li>To check: When opening another document, keywords are still highlighted</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Windows resizing
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Predicted labels are displayed in bold</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>Selected labels are checked</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 </table>

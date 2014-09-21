@@ -479,25 +479,25 @@
 <tr>
   <td>Drag&amp;Drop: Moving pages inside a document
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Drag&amp;Drop: Moving pages from a document to another
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Document edit dialog: changing the date
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Document edit dialog: adding keywords + finding them by searching
   </td>
-  <td>TODO</td>
+  <td>[#327](https://github.com/jflesch/paperwork/issues/327)</td>
 </tr>
 
 <tr>

@@ -553,7 +553,7 @@
 
   <tr>
     <td>Printing of a portrait page(s)</td>
-    <td>TODO</td>
+    <td>OK</td>
   </tr>
 
   <tr>
@@ -563,7 +563,7 @@
 
   <tr>
     <td>Printing of a portrait landscape page(s)</td>
-    <td>TODO</td>
+    <td>OK</td>
   </tr>
 
 </table>

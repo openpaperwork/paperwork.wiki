@@ -57,7 +57,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the selected scanner</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -66,7 +66,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new resolution</li>
     </ul>
    </td>
-   <td>TODO</td>
+   <td>OK</td>
 </tr>
 
 <tr>
@@ -75,7 +75,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR setting</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -84,7 +84,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -93,7 +93,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -102,7 +102,7 @@
       <li>To check: When "Apply" is clicked, the configuration is updated with the new OCR settings</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 </table>

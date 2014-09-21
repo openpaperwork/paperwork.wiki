@@ -34,7 +34,7 @@
       <li>To check: Once the scan is done, the previous calibration settings are displayed</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -43,10 +43,10 @@
       <li>To check: Handles can be moved</li>
       <li>To check: Zoom settings works</li>
       <li>To check: Clicking outside of an handle change the zoom level (ajusted --> 1.0 --> adjusted --> ...)</li>
-      <li>To check: When "Apply" is clicked, the configuration is updated with the new settings</li>
+      <li>To check: When "Ok" is clicked, the configuration is updated with the new settings</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>

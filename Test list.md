@@ -321,67 +321,67 @@
 
 <tr>
   <td>Multiscan dialog: when the dialog is opened while an editable document is selected, the document list starts with "current document" (+ 0 pages)</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: when the dialog is not opened while an editable document or is opened on a new document, the document list does not start with "current document"</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: Clicking on "add" adds a document to the list with 1 page to scan</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: Clicking on "remove" removes a document from the list</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: Button "Remove" is disable when the selected document is "current document"</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: Clicking on "modify" let changes the number of pages for the selected document</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: Double clicking on the number of pages for a document let change this number</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: When the scan is started, a thumbnails list is displayed (all gray)</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: While scanning, the thumbnails are updated on-the-fly</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Multiscan dialog: While running the OCR, a spinner is displayed above the corresponding thumbnail</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Main window, for each page: Scan animation: Scan is displayed on-the-fly during scanning</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>Main window, for each page: Scan animation: Red line shows where the scan currently is</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>Main window, for each page: OCR animation: Page is reduced, display 4 times, and rotated 4 times at different angles</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
@@ -391,27 +391,27 @@
 
 <tr>
   <td>Main window, for each page: OCR animation: Spinners are displayed on each page orientation</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>Main window, for each page: OCR animation: Spinners are removed after each OCR process ends</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>Main window, for each page: OCR animation: When all the OCR processes are done, zoom on the best one</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>Main window, for each page: End of scan &amp; OCR: The new page is displayed and selected</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>End of scan &amp; OCR: The document is added in the document list and selected</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 </table>

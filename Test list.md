@@ -15,14 +15,14 @@
   <td>When the dialog opens:<br/>
   To check: scanners correctly detected
   </td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 
 <tr>
   <td>Changing work directory:<br/>
   To check: When "Apply" is clicked, the new directory must be taken into account</td>
-  <td>TODO</td>
+  <td>OK</td>
 </tr>
 
 <tr>

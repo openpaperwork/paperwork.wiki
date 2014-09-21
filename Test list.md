@@ -386,7 +386,7 @@
 
 <tr>
   <td>Main window, for each page: OCR animation: Disabled angles are crossed</td>
-  <td>TODO</td> 
+  <td>OK</td>
 </tr>
 
 <tr>

@@ -118,7 +118,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
-  </
+  </tr>
 
 <tr>
   <td>Zoom level:

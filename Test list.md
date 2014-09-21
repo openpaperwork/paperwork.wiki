@@ -437,7 +437,7 @@
       <li>The doc thumbnail in the page list must be updated</li>
     </ul>
   </td>
-  <td>TODO</td>
+  <td>KO: wrong page selected in the page list</td>
 </tr>
 
 <tr>

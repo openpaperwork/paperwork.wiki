@@ -226,17 +226,17 @@
 
 <tr>
   <td>While typing: Doc list is updated to show only documents containing the keywords (approximate search)</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>While typing: Page list : Pages of the current document containing the keywords get highlighted</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 <tr>
   <td>While typing: Keywords are highlighted on the currently displayed page(s)</td>
-  <td>TODO</td> 
+  <td>OK</td> 
 </tr>
 
 </table>

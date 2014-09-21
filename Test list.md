@@ -523,7 +523,7 @@
 
   <tr>
     <td>Redo OCR on the current document</td>
-    <td>TODO</td>
+    <td>OK</td>
   </tr>
 
   <tr>

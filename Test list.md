@@ -437,7 +437,7 @@
       <li>The doc thumbnail in the page list must be updated</li>
     </ul>
   </td>
-  <td>[#326](https://github.com/jflesch/paperwork/issues/326)</td>
+  <td><a href="https://github.com/jflesch/paperwork/issues/326">#326</a></td>
 </tr>
 
 <tr>
@@ -448,7 +448,7 @@
       <li>The doc thumbnail in the page list must be updated</li>
     </ul>
   </td>
-  <td>[#326](https://github.com/jflesch/paperwork/issues/326)</td> 
+  <td><a href="https://github.com/jflesch/paperwork/issues/326">#326</a></td>
 </tr>
 
 <tr>
@@ -459,7 +459,7 @@
       <li>The doc thumbnail in the page list must be updated</li>
     </ul>
   </td>
-  <td>[#326](https://github.com/jflesch/paperwork/issues/326)</td>
+  <td><a href="https://github.com/jflesch/paperwork/issues/326">#326</a></td>
 </tr>
 
 </table>
@@ -497,7 +497,7 @@
 <tr>
   <td>Document edit dialog: adding keywords + finding them by searching
   </td>
-  <td>[#327](https://github.com/jflesch/paperwork/issues/327)</td>
+  <td><a href="https://github.com/jflesch/paperwork/issues/327">#327</a></td>
 </tr>
 
 <tr>

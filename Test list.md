@@ -547,8 +547,8 @@
   </tr>
 
   <tr>
-    <td>Printing preview of a portrait page(s)</td>
-    <td>TODO</td>
+    <td>Preview of a portrait page(s)</td>
+    <td>OK</td>
   </tr>
 
   <tr>
@@ -557,8 +557,8 @@
   </tr>
 
   <tr>
-    <td>Printing preview of a landscape page(s)</td>
-    <td>TODO</td>
+    <td>Preview of a landscape page(s)</td>
+    <td>OK</td>
   </tr>
 
   <tr>

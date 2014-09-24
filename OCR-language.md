@@ -8,19 +8,22 @@ Note that Paperwork also automatically use available spellcheckers (aspell, ispe
 
 ## Debian
 
+```
 # OCR (Tesseract)
-$ apt-get install tesseract-ocr tesseract-ocr-&lt;lang&gt;
+$ sudo apt-get install tesseract-ocr tesseract-ocr-&lt;lang&gt;
 
 # Spell checking (myspell)
-$ apt-get install myspell myspell-&lt;lang&gt;
+$ sudo apt-get install myspell myspell-&lt;lang&gt;
+```
 
 ## Fedora
 
 ## Ubuntu
 
+```
 # OCR (Tesseract)
-$ apt-get install tesseract-ocr tesseract-ocr-&lt;lang&gt;
+$ sudo apt-get install tesseract-ocr tesseract-ocr-&lt;lang&gt;
 
 # Spell checking (myspell)
-$ apt-get install myspell myspell-&lt;lang&gt;
-
+$ sudo apt-get install myspell myspell-&lt;lang&gt;
+```

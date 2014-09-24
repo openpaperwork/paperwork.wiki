@@ -11,6 +11,6 @@ Some scanners have many sources/input. Basic scanners have only one source : Fla
   <tr>
   <tr>
     <td>Flatbed and feeder</td>
-    <td><img src="" alt="[nop]"></td>
+    <td><img src="http://newbusinesstechnology.co.uk/wp-content/uploads/2011/05/document-scanner.jpg" alt="[nop]" width="250" height="250"></td>
   <tr>
 </table>

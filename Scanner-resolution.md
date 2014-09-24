@@ -1,12 +1,12 @@
 Scanner resolution defines how detailed the images coming from your scanner must be.
 
-* Higher resolutions mean:
+* Higher resolutions mean
   * longer scans,
   * longer OCR,
   * more time to display,
   * more space used on disk,
   * but also better OCR.
-* Lower resolutions mean:
+* Lower resolutions mean
   * shorter scans,
   * shorter OCR,
   * less time to display,

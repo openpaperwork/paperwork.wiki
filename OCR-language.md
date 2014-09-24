@@ -12,7 +12,7 @@ Note that Paperwork also automatically use available spellcheckers (aspell, ispe
 # OCR (Tesseract)
 $ sudo apt-get install tesseract-ocr tesseract-ocr-<lang>
 
-# Spell checking (myspell)
+# Spell checking (aspell)
 $ sudo apt-get install myspell myspell-<lang>
 ```
 

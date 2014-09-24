@@ -2,7 +2,7 @@ Some scanners have many sources/input. Basic scanners have only one source : Fla
 
 The settings here is the default source to use.
 
-Note that if you select "Flatbed" here and use the multi-scan dialog, Paperwork will automatically switch to the Feeder source of your scanner.
+Note that if you select "Flatbed" here and use the multi-scan dialog, Paperwork will automatically switch to the Feeder source.
 
 <table>
   <tr>

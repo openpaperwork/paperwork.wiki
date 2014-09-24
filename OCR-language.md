@@ -18,6 +18,14 @@ $ sudo apt-get install myspell myspell-<lang>
 
 ## Fedora
 
+```
+# OCR (Tesseract)
+$ sudo yum install tesseract tesseract-langpack-<lang>
+
+# Spell checking (myspell)
+$ sudo yum install aspell aspell-<lang>
+```
+
 ## Ubuntu
 
 ```

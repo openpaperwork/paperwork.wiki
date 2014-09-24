@@ -10,10 +10,10 @@ Note that Paperwork also automatically use available spellcheckers (aspell, ispe
 
 ```
 # OCR (Tesseract)
-$ sudo apt-get install tesseract-ocr tesseract-ocr-&lt;lang&gt;
+$ sudo apt-get install tesseract-ocr tesseract-ocr-<lang>
 
 # Spell checking (myspell)
-$ sudo apt-get install myspell myspell-&lt;lang&gt;
+$ sudo apt-get install myspell myspell-<lang>
 ```
 
 ## Fedora
@@ -22,8 +22,8 @@ $ sudo apt-get install myspell myspell-&lt;lang&gt;
 
 ```
 # OCR (Tesseract)
-$ sudo apt-get install tesseract-ocr tesseract-ocr-&lt;lang&gt;
+$ sudo apt-get install tesseract-ocr tesseract-ocr-<lang>
 
 # Spell checking (myspell)
-$ sudo apt-get install myspell myspell-&lt;lang&gt;
+$ sudo apt-get install myspell myspell-<lang>
 ```

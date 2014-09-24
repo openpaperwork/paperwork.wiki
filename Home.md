@@ -4,6 +4,14 @@
 * [Updating](wiki/Update)
 * [FAQ/Tips](wiki/FAQ)
 * [Contact](wiki/Contact)
+* Help pages
+  * Settings
+    * [Scanner calibration](wiki/Scanner-calibration)
+    * [Scanner source](wiki/Scanner-source)
+    * [Scanner resolution](wiki/Scanner-resolution)
+    * [OCR enabled](wiki/OCR-enabled)
+    * [OCR language](wiki/OCR-language)
+    * [OCR orientation detection](wiki/OCR-orientation-detection)
 
 
 ### For developers

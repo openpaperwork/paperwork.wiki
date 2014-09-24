@@ -12,7 +12,7 @@ Note that Paperwork also automatically use available spellcheckers (aspell, ispe
 # OCR (Tesseract)
 $ sudo apt-get install tesseract-ocr tesseract-ocr-<lang>
 
-# Spell checking (aspell)
+# Spell checking (myspell)
 $ sudo apt-get install myspell myspell-<lang>
 ```
 
@@ -22,7 +22,7 @@ $ sudo apt-get install myspell myspell-<lang>
 # OCR (Tesseract)
 $ sudo yum install tesseract tesseract-langpack-<lang>
 
-# Spell checking (myspell)
+# Spell checking (aspell)
 $ sudo yum install aspell aspell-<lang>
 ```
 

@@ -4,10 +4,23 @@ To get better results, OCR tools need to know the language used in the document(
 
 The language available in the settings dialog of Paperwork are those understood by the automatically-selected OCR tool (Tesseract or Cuneiform). If your language is not in the list, it means the OCR tool doesn't have the data required to read your language.
 
-Note that Paperwork also automatically use available spellcheckers (aspell, ispell, myspell, etc) to improve the detection of the orientation of the page. It means your spellchecker must have the dictionary corresponding to your language installed.
+Note that Paperwork also automatically use available spellcheckers (aspell, ispell, myspell, etc) to improve the detection of the orientation of the page. It means your spellchecker must have the dictionary corresponding to your language installed. Warning: if no spellcheck is installed or if it doesn't have the required dictionary, Paperwork will try to detect the orientation without spellchecking (--> no error dialog displayed)
 
 ## Debian
+
+# OCR (Tesseract)
+$ apt-get install tesseract-ocr tesseract-ocr-&lt;lang&gt;
+
+# Spell checking (myspell)
+$ apt-get install myspell myspell-&lt;lang&gt;
 
 ## Fedora
 
 ## Ubuntu
+
+# OCR (Tesseract)
+$ apt-get install tesseract-ocr tesseract-ocr-&lt;lang&gt;
+
+# Spell checking (myspell)
+$ apt-get install myspell myspell-&lt;lang&gt;
+

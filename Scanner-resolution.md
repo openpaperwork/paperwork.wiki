@@ -14,6 +14,6 @@ Scanner resolution defines how detailed the images coming from your scanner must
   * but also inferior OCR,
   * and possibly unreadable image (even by a human).
 
-300 dpi is considered a good trade-off.
+300 dpi is considered a good trade-off. You may want to reduce it to 200 dpi on slow computers.
 
 ![example of 2 different scan resolutions](http://www.t-pw.com/wp-content/uploads/what-is-dpi-resolution-img-main.jpg)

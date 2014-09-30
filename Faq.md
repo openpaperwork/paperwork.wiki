@@ -57,4 +57,4 @@ Also, please keep in mind I'm doing this on my free time. In other words, I have
 
 ### Why can't X be configured ?
 
-Because if I added all the options everyone want, the settings dialog would look like [the space shuttle panel](https://farm5.staticflickr.com/4106/4966966455_6d360836eb_m.jpg).
+Because if we added all the options everyone want, the settings dialog would look like [the space shuttle panel](https://farm5.staticflickr.com/4106/4966966455_6d360836eb_m.jpg).

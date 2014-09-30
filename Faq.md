@@ -43,3 +43,9 @@ Note that there are other dependencies installed with Paperwork. However, python
 ### Why did you do X instead of Y ?
 
 Because.
+
+If you don't like what I did, your options are:
+* Try to explain to me how doing things your way would benefit me or Paperwork.
+* Send a patch. Then we will have an extensive discussion regarding how you are breaking multiple use cases.
+
+I'm not going to do anything just because it looks better to you.

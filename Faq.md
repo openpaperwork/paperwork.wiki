@@ -51,3 +51,5 @@ If you don't like what I did, your options are:
 * To send a patch. However, [please also open a ticket](https://github.com/jflesch/paperwork/issues/) first, so we can discuss the numerous use cases you're going to break.
 
 I'm not going to do anything just because it looks better to you. I'm also not going to do anything just to satisfy a weird use case that only concern you.
+
+Also, please keep in mind I'm doing this on my free time. In other words, I have a very limited amount of time I can spend on Paperwork. So weird or crazy (but valid) feature requests may be delayed from version to version until the end of time.

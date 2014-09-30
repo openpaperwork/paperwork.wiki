@@ -42,6 +42,8 @@ Note that there are other dependencies installed with Paperwork. However, python
 
 ### Why did you do X instead of Y ?
 
+Variant: Why haven't you implemented X yet ?
+
 Because.
 
 If you don't like what I did, your options are:

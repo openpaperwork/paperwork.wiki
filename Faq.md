@@ -57,4 +57,4 @@ Also, please keep in mind I'm doing this on my free time. In other words, I have
 
 ### Why can't X be configured ?
 
-Because if we added all the options everyone want, the settings dialog would look like [the space shuttle panel](http://www.enterprise-dashboard.com/img/cockpit-dashboard.jpg). I'm not going to design a crazy GUI like [the](http://www.soapui.org/eclipse/images/eclipse-preferences.gif) [one](http://www.gurucoding.com/en/raspberry_pi_eclipse/images/eclipse_raspberry_pi_19.png) [of](http://i.stack.imgur.com/pPboy.png) [Eclipse](https://www.clear.rice.edu/comp310/Eclipse/Jigloo/screen_annotated.png).
+Because if we added all the options everyone want, the settings dialog would look like [the space shuttle panel](http://www.enterprise-dashboard.com/img/cockpit-dashboard.jpg). I'm not going to design a crazy GUI like [the](http://www.soapui.org/eclipse/images/eclipse-preferences.gif) [one](http://www.gurucoding.com/en/raspberry_pi_eclipse/images/eclipse_raspberry_pi_19.png) [of](http://swtswing.sourceforge.net/screenshots/images/EclipseWinL&F.png) [Eclipse](https://www.clear.rice.edu/comp310/Eclipse/Jigloo/screen_annotated.png).

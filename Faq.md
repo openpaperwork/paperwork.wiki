@@ -45,7 +45,7 @@ Note that there are other dependencies installed with Paperwork. However, python
 Because.
 
 If you don't like what I did, your options are:
-* Try to explain to me how doing things your way would **concretely** benefit Paperwork, its users, or even better, me. Please provide examples.
-* Send a patch. However, [please open a ticket](https://github.com/jflesch/paperwork/issues/) first, so we can discuss the numerous use cases you're going to break.
+* [Please open a ticket](https://github.com/jflesch/paperwork/issues/). Try to explain to me how doing things your way would **concretely** benefit Paperwork, its users, or even better, me. Please provide **realistic** examples and use cases.
+* Send a patch. However, [please also open a ticket](https://github.com/jflesch/paperwork/issues/) first, so we can discuss the numerous use cases you're going to break.
 
 I'm not going to do anything just because it looks better to you. I'm also not going to do anything just to satisfy a weird use case that only concern you.

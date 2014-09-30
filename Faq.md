@@ -47,7 +47,7 @@ Variant: Why haven't you implemented X yet ?
 Because the [SABDFL](en.wikipedia.org/wiki/Benevolent_Dictator_for_Life) (me) said so.
 
 If you want something changed or improved, your options are:
-* [To open a ticket](https://github.com/jflesch/paperwork/issues/). Try to explain how doing things your way would **concretely** benefit Paperwork, its users, or even better, me. Please provide **realistic** examples and use cases.
+* [To open a ticket](https://github.com/jflesch/paperwork/issues/). Try to explain how doing things your way would **concretely** benefit Paperwork, its users, or even better, [SABDFL](en.wikipedia.org/wiki/Benevolent_Dictator_for_Life). Please provide **realistic** examples and use cases.
 * To send a patch. However, [please also open a ticket](https://github.com/jflesch/paperwork/issues/) first, so we can discuss the numerous use cases you're going to break.
 
 Let's be honest: I'm not going to do anything just because it looks better to you. I'm also not going to do anything just to satisfy a weird use case that only concern you. So please do your best to be convincing without being annoying :)

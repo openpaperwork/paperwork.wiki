@@ -1,5 +1,7 @@
 workdir|rootdir = ~/papers
 
+### Global organisation
+
 In the work directory, you have folders, one per document.
 
 The folder names are (usually) the scan/import date of the document:
@@ -24,14 +26,6 @@ In every folder you have:
     [hOCR](https://docs.google.com/document/d/1QQnIQtvdAC_8n92-LhwPcjtAUFwBlzE8EWnKAxlgVf0/preview)
 	file, containing all the words found on the page using the OCR. Some PDF contains crap instead
 	of the real text, so running the OCR on them can sometimes be useful.
-
-With Tesseract, the hOCR file can be obtained with following command:
-
-	tesseract paper.<X>.jpg paper.<X> -l <lang> hocr && mv paper.<X>.html paper.<X>.words
-
-For example:
-
-	tesseract paper.1.jpg paper.1 -l fra hocr && mv paper.1.html paper.1.words
 
 Here is an example a work directory organisation:
 
@@ -63,6 +57,18 @@ Here is an example a work directory organisation:
 	/home/jflesch/papers/20130106_1309_44/labels
 	/home/jflesch/papers/20130106_1309_44/extra.txt
 
+### hOCR files
+
+With Tesseract, the hOCR file can be obtained with following command:
+
+	tesseract paper.<X>.jpg paper.<X> -l <lang> hocr && mv paper.<X>.html paper.<X>.words
+
+For example:
+
+	tesseract paper.1.jpg paper.1 -l fra hocr && mv paper.1.html paper.1.words
+
+### Label files
+
 Here is an example of content of a label file:
 
 ```
@@ -71,3 +77,4 @@ logement,#f6b6ffff0000
 ```
 
 It's always [label],[color]. For a same label, the color should always be the same.
+

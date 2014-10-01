@@ -62,3 +62,12 @@ Here is an example a work directory organisation:
 	/home/jflesch/papers/20130106_1309_44/paper.2.words
 	/home/jflesch/papers/20130106_1309_44/labels
 	/home/jflesch/papers/20130106_1309_44/extra.txt
+
+Here is an example of content of a label file:
+
+```
+facture,#0000b1588c61
+logement,#f6b6ffff0000
+```
+
+It's always [label],[color]. For a same label, the color should always be the same.

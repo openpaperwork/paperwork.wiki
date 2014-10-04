@@ -4,6 +4,8 @@ Your problems or your questions may interest other people. Please, **do not cont
 
 [paperwork-gui@googlegroups.com](https://groups.google.com/d/forum/paperwork-gui)
 
+To subscribe without a google account, send an email to paperwork-gui+subscribe@googlegroups.com
+
 This is the place to go if:
 * you have any questions regarding Paperwork, Pyocr, or Pyinsane
 * you want to discuss a new functionality for Paperwork, Pyocr or Pyinsane

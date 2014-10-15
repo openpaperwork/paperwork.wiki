@@ -13,7 +13,7 @@
     * [OCR language](wiki/OCR-language)
     * [OCR orientation detection](wiki/OCR-orientation-detection)
   * [File import (PDF, JPEG, etc)](wiki/File-import)
-  * [Doc or page export (PDF, JPEG, etc)](wiki/File-export)
+  * [Doc or page export (PDF, JPEG, etc)](wiki/Doc-page-export)
 
 ### For developers
 

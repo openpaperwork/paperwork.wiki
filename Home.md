@@ -12,7 +12,7 @@
     * [OCR enabled](wiki/OCR-enabled)
     * [OCR language](wiki/OCR-language)
     * [OCR orientation detection](wiki/OCR-orientation-detection)
-
+  * [File import](wiki/File-import)
 
 ### For developers
 

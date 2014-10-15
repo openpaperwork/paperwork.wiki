@@ -12,7 +12,8 @@
     * [OCR enabled](wiki/OCR-enabled)
     * [OCR language](wiki/OCR-language)
     * [OCR orientation detection](wiki/OCR-orientation-detection)
-  * [File import](wiki/File-import)
+  * [File import (PDF, JPEG, etc)](wiki/File-import)
+  * [File export (PDF, JPEG, etc)](wiki/File-export)
 
 ### For developers
 

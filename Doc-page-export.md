@@ -1,0 +1,1 @@
+[doc export](https://raw.githubusercontent.com/jflesch/paperwork-screenshots/master/0.2/help/paperwork_export.png)

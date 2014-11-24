@@ -1,6 +1,8 @@
+![screenshot of the settings window](https://raw.githubusercontent.com/jflesch/paperwork-screenshots/master/0.2/help/paperwork_orientation_detection.png)
+
 After each scan, Paperwork uses [OCR](http://en.wikipedia.org/wiki/Optical_character_recognition) to guess the page orientation. It implies running the OCR on all 4 possible orientations, and figure out what looks the best.
 
-[TODO: Add screenshot of the OCR process]
+![Screenshot of the OCR process](https://raw.githubusercontent.com/jflesch/paperwork-screenshots/master/0.2/help/paperwork_ocr.png)
 
 Problem is, OCR is very CPU- and time-expensive.
 

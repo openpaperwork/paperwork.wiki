@@ -4,8 +4,8 @@ When you scan a page using Paperwork, Paperwork will immediately run the [OCR](h
 
 In case you want to scan a *lot* of pages quickly (for instance, the first time you use Paperwork), OCR can be temporarily disabled.
 
-[TODO: Screenshot of the setting]
+![Screenshot of the OCR settings](https://raw.githubusercontent.com/jflesch/paperwork-screenshots/master/0.2/help/paperwork_settings_ocr_enabled.png)
 
 OCR can then be run on all the documents managed by Paperwork in one shot : Application menu --&gt; "Advanced" --&gt; " Redo OCR on all the documents"
 
-[TODO: Screenshot of the application menu]
+![Screenshot of the option "Redo OCR on all documents"](https://raw.githubusercontent.com/jflesch/paperwork-screenshots/master/0.2/help/paperwork_redo_ocr_on_all.png)

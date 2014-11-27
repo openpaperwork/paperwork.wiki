@@ -60,3 +60,31 @@ Also, please keep in mind I'm doing this on my free time. In other words, I have
 Because if we added all the options everyone want, the settings dialog would look like [the space shuttle panel](http://www.enterprise-dashboard.com/img/cockpit-dashboard.jpg). I'm not going to design a crazy GUI like [the](http://www.soapui.org/eclipse/images/eclipse-preferences.gif) [one](http://www.gurucoding.com/en/raspberry_pi_eclipse/images/eclipse_raspberry_pi_19.png) [of](http://swtswing.sourceforge.net/screenshots/images/EclipseWinL&F.png) [Eclipse](https://www.clear.rice.edu/comp310/Eclipse/Jigloo/screen_annotated.png).
 
 However, in the future, there may be hidden settings in the configuration file to accommodate weird requirements.
+
+
+### How can I get statistics regarding my documents ?
+
+Statistics are fun. Unfortunately, they are not really helpful here, so there is only a script to get some.
+
+    $ git clone https://github.com/jflesch/paperwork.git
+    $ cd paperwork
+    $ scripts/stats.py
+    (...)
+    Statistics
+    ==========
+    Total number of documents: 965
+    Total number of pages: 1801
+    Total number of words: 1875857
+    Total words len: 8702511
+    Total number of unique words: 56680
+    ===
+    Maximum number of pages in one document: 75
+    Maximum word length: 179
+    Average word length: 4.639219
+    Average number of words per page: 1041.564131
+    Average number of words per document: 1943.893264
+    Average number of pages per document: 1.866321
+    Average number of unique words per document: 724.718135
+    Average accuracy of label prediction (global): 95%
+    Average accuracy of label prediction (positive): 64%
+    Average accuracy of label prediction (negative): 97%

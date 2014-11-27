@@ -8,7 +8,7 @@
 ### How to import many PDF documents in one shot ?
 
 1. Create a directory
-2. Put all your PDFs in it (no sub-directory)
+2. Put all your PDFs in it
 3. In paperwork, in the Application Menu (or menu "Document" in 0.1) -> "Import file(s)"
 4. Select the directory containing all the PDFs
 

@@ -64,7 +64,7 @@ However, in the future, there may be hidden settings in the configuration file t
 
 ### How can I get statistics regarding my documents ?
 
-Statistics are fun. Unfortunately, they are not really helpful here, so there is only a script to get some.
+Statistics are fun. Unfortunately, they are not really helpful here, so there is nothing in the GUI to get some. However, there is a script:
 
     $ git clone https://github.com/jflesch/paperwork.git
     $ cd paperwork

@@ -9,7 +9,7 @@
 
 1. Create a directory
 2. Put all your PDFs in it
-3. In paperwork, in the Application Menu (or menu "Document" in 0.1) -> "Import file(s)"
+3. In paperwork, in the sub-menu next to the "Print" button -> "Import file(s)"
 4. Select the directory containing all the PDFs
 
 ### Where are Paperwork files located ?

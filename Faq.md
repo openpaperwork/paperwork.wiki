@@ -44,7 +44,7 @@ Note that there are other dependencies installed with Paperwork. However, python
 
 Variant: Why haven't you implemented X yet ?
 
-Because the [SABDFL](http://en.wikipedia.org/wiki/Benevolent_Dictator_for_Life) (me) said so.
+Because the [SABDFL](http://en.wikipedia.org/wiki/Benevolent_Dictator_for_Life) (me) said so :)
 
 If you want something changed or improved, your options are:
 * [To open a ticket](https://github.com/jflesch/paperwork/issues/). Try to explain how doing things your way would **concretely** benefit Paperwork, its users, or even better, the [SABDFL](http://en.wikipedia.org/wiki/Benevolent_Dictator_for_Life). Please provide **realistic** examples and use cases. Even better : Make *me* want to do it (see [issue #356](https://github.com/jflesch/paperwork/issues/356) for a very good example).

@@ -54,6 +54,8 @@ Let's be honest: I'm not going to do anything just because it looks better to yo
 
 Also, please keep in mind I'm doing this on my free time. In other words, I have a very limited amount of time I can spend on Paperwork. So weird or crazy (but valid) features may be delayed from version to version until the end of time.
 
+TL;DR: Make *me* want to do it, or do it yourself after discussing it first. See for example [issue #356](https://github.com/jflesch/paperwork/issues/356)
+
 
 ### Why can't X be configured ?
 

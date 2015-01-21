@@ -66,25 +66,27 @@ However, in the future, there may be hidden settings in the configuration file t
 
 Statistics are fun. Unfortunately, they are not really helpful here, so there is nothing in the GUI to get some. However, there is a script:
 
-    $ git clone https://github.com/jflesch/paperwork.git
-    $ cd paperwork
-    $ scripts/stats.py
-    (...)
-    Statistics
-    ==========
-    Total number of documents: 965
-    Total number of pages: 1801
-    Total number of words: 1875857
-    Total words len: 8702511
-    Total number of unique words: 56680
-    ===
-    Maximum number of pages in one document: 75
-    Maximum word length: 179
-    Average word length: 4.639219
-    Average number of words per page: 1041.564131
-    Average number of words per document: 1943.893264
-    Average number of pages per document: 1.866321
-    Average number of unique words per document: 724.718135
-    Average accuracy of label prediction (global): 95%
-    Average accuracy of label prediction (positive): 64%
-    Average accuracy of label prediction (negative): 97%
+```
+$ git clone https://github.com/jflesch/paperwork.git
+$ cd paperwork
+$ scripts/stats.py
+(...)
+Statistics
+==========
+Total number of documents: 989
+Total number of pages: 1846
+Total number of words: 382490
+Total words len: 2751489
+Total number of unique words: 54399
+===
+Maximum number of pages in one document: 75
+Maximum word length: 179
+Average word length: 7.193623
+Average number of words per page: 207.199350
+Average number of words per document: 386.744186
+Average number of pages per document: 1.866532
+Average number of unique words per document: 202.777553
+Average accuracy of label prediction (global): 98%
+Average accuracy of label prediction (positive): 88%
+Average accuracy of label prediction (negative): 99%
+```

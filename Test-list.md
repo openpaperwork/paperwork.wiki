@@ -489,7 +489,11 @@
 </tr>
 
 <tr>
-  <td>Document edit dialog: changing the date
+  <td>Document edit dialog/panel: changing the date.
+    <ul>
+      <li>If the order of the document is changed by the date change, the document list must be updated accordingly</li>
+      <li>The document must be correctly reselected in the document list</li>
+    </ul>
   </td>
   <td>OK</td>
 </tr>

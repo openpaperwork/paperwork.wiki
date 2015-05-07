@@ -10,10 +10,12 @@ Note that the dependency list evolve. So if you decide to use the unstable branc
     $ cd paperwork
     $ git checkout unstable
     $ sudo python ./setup.py install
+    $ paperwork-chkdeps
 
 ## From old unstable to latest unstable
 
     $ cd paperwork
     $ git pull
     $ sudo python ./setup.py install
+    $ paperwork-chkdeps
 

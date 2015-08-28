@@ -463,7 +463,7 @@
 </tr>
 
 <tr>
-  <td>Deleting a document
+  <td>Deleting a page
   </td>
   <td>OK</td>
 </tr>

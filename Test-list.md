@@ -462,6 +462,12 @@
   <td><a href="https://github.com/jflesch/paperwork/issues/326">#326</a></td>
 </tr>
 
+<tr>
+  <td>Deleting a document
+  </td>
+  <td>OK</td>
+</tr>
+
 </table>
 
 ### Document editing
@@ -506,6 +512,12 @@
 
 <tr>
   <td>Ctrl+E opens the document edit dialog
+  </td>
+  <td>OK</td>
+</tr>
+
+<tr>
+  <td>Deleting a document
   </td>
   <td>OK</td>
 </tr>

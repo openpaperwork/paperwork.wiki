@@ -33,6 +33,23 @@ If you installed Paperwork manually:
 
 Note that there are other dependencies installed with Paperwork. However, python-pip can't detect and remove automatically unused dependencies. This is why you should use your distribution package(s) if possible.
 
+### How to change the file browser used by Paperwork
+
+When you click "Open document directory", Paperwork uses your default file browser (the one called by 'xdg-open'). To change it, as normal user:
+
+- Nautilus (Gnome's file browser):
+
+```
+xdg-mime default nautilus.desktop inode/directory
+```
+
+- Thunar (XFCE's file browser):
+
+```
+xdg-mime default Thunar.desktop inode/directory
+```
+
+
 ### Why did you do X instead of Y ?
 
 Variant: Why haven't you implemented X yet ?

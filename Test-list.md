@@ -8,6 +8,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
 
@@ -118,6 +119,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
 <tr>
@@ -217,6 +219,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
 <tr>
@@ -252,6 +255,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
 <tr>
@@ -317,6 +321,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
 <tr>
@@ -427,6 +432,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
 <tr>
@@ -480,6 +486,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
 <tr>
@@ -535,6 +542,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
   <tr>
@@ -560,6 +568,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
   <tr>
@@ -595,6 +604,7 @@
   <tr>
     <th>Tests</th>
     <th>0.2</th>
+    <th>0.3.0</th>
   </tr>
 
 <tr>

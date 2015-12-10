@@ -561,6 +561,7 @@
   <td>Document edit dialog: adding keywords + finding them by searching
   </td>
   <td><a href="https://github.com/jflesch/paperwork/issues/327">#327</a></td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>

@@ -247,21 +247,31 @@
 <tr>
   <td>Ctrl-F: Jump to to the search text field + select the previous search</td>
   <td>OK</td>
+  <td>KO 2015/12/10 ([414](https://github.com/jflesch/paperwork/issues/414))</td>
 </tr>
 
 <tr>
   <td>While typing: Doc list is updated to show only documents containing the keywords (approximate search)</td>
-  <td>OK</td> 
+  <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
   <td>While typing: Page list : Pages of the current document containing the keywords get highlighted</td>
-  <td>OK</td> 
+  <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
   <td>While typing: Keywords are highlighted on the currently displayed page(s)</td>
-  <td>OK</td> 
+  <td>OK</td>
+  <td>OK 2015/12/10</td>
+</tr>
+
+<tr>
+  <td>While typing: Suggestions are provided</td>
+  <td></td>
+  <td>KO 2015/12/10 ([415](https://github.com/jflesch/paperwork/issues/415))
 </tr>
 
 </table>

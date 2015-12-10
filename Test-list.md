@@ -17,6 +17,7 @@
   To check: scanners correctly detected
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 
@@ -24,6 +25,7 @@
   <td>Changing work directory:<br/>
   To check: When "Apply" is clicked, the new directory must be taken into account</td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
@@ -36,6 +38,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>

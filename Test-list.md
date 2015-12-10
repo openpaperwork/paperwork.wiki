@@ -247,7 +247,7 @@
 <tr>
   <td>Ctrl-F: Jump to to the search text field + select the previous search</td>
   <td>OK</td>
-  <td>KO 2015/12/10 ([414](https://github.com/jflesch/paperwork/issues/414))</td>
+  <td>KO 2015/12/10 <a href="https://github.com/jflesch/paperwork/issues/414">[414]</a></td>
 </tr>
 
 <tr>
@@ -271,7 +271,7 @@
 <tr>
   <td>While typing: Suggestions are provided</td>
   <td></td>
-  <td>KO 2015/12/10 ([415](https://github.com/jflesch/paperwork/issues/415))
+  <td>KO 2015/12/10 <a href="https://github.com/jflesch/paperwork/issues/415">[415]</a>
 </tr>
 
 </table>

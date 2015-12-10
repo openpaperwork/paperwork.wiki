@@ -476,6 +476,7 @@
     </ul>
   </td>
   <td><a href="https://github.com/jflesch/paperwork/issues/326">#326</a></td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -487,6 +488,7 @@
     </ul>
   </td>
   <td><a href="https://github.com/jflesch/paperwork/issues/326">#326</a></td>
+  <td>OK</td>
 </tr>
 
 <tr>
@@ -498,11 +500,13 @@
     </ul>
   </td>
   <td><a href="https://github.com/jflesch/paperwork/issues/326">#326</a></td>
+  <td>KO 2015/12/10 <a href="https://github.com/jflesch/paperwork/issues/418">[418]</a></td>
 </tr>
 
 <tr>
   <td>Deleting a page
   </td>
+  <td>OK</td>
   <td>OK</td>
 </tr>
 

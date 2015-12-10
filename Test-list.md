@@ -85,6 +85,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
@@ -94,6 +95,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>N/A</td>
 </tr>
 
 <tr>
@@ -103,6 +105,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>N/A</td>
 </tr>
 
 <tr>
@@ -112,6 +115,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 </table>
@@ -137,6 +141,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>N/A</td>
 </tr>
 
 <tr>
@@ -146,6 +151,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>N/A</td>
 </tr>
 
 <tr>
@@ -157,26 +163,30 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
   <td>Click on a page:
     <ul>
-      <li>To check: The page is selected in the page list</li>
+      <li>To check: 0.2.x: The page is selected in the page list</li>
       <li>To check: The page is loaded and then displayed (--> scrolled to the page)</li>
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
   <td>Scrolling:
     <ul>
       <li>To check: On scrolling, page are loaded as they are displayed</li>
-      <li>To check: Page are correctly selected in the page list</li>
+      <li>To check: 0.2.x: Page are correctly selected in the page list</li>
+      <li>To check: Page number is updated based on the page on which the user currently is</li>
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
@@ -186,6 +196,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
@@ -196,22 +207,25 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
-  <td>Windows resizing
-  </td>
+  <td>Windows resizing</td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
   <td>Predicted labels are displayed in bold</td>
-  <td>OK</td> 
+  <td>OK</td>
+  <td>N/A</td>
 </tr>
 
 <tr>
   <td>Selected labels are checked</td>
-  <td>OK</td> 
+  <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 </table>

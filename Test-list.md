@@ -51,6 +51,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
@@ -62,15 +63,19 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
   <td>Select another resolution:
     <ul>
-      <li>To check: When "Apply" is clicked, the configuration is updated with the new resolution</li>
+      <li>To check:<br>
+         0.2.x: When "Apply" is clicked, the configuration is updated with the new resolution<br>
+         0.3.x: When the dialog, the configuration is updated with the new resolution</li>
     </ul>
    </td>
    <td>OK</td>
+   <td>OK 2015/12/10</td>
 </tr>
 
 <tr>

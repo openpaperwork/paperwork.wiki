@@ -529,12 +529,21 @@
   <td>Drag&amp;Drop: Moving pages inside a document
   </td>
   <td>OK</td>
+  <td>OK</td>
 </tr>
 
 <tr>
   <td>Drag&amp;Drop: Moving pages from a document to another
   </td>
   <td>OK</td>
+  <td>OK</td>
+</tr>
+
+<tr>
+  <td>Drag&amp;Drop: Moving pages from a document to a new one
+  </td>
+  <td></td>
+  <td>KO 2015/12/10 <a href="https://github.com/jflesch/paperwork/issues/419">[419]</a></td>
 </tr>
 
 <tr>
@@ -545,6 +554,7 @@
     </ul>
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 <tr>
@@ -557,12 +567,14 @@
   <td>Ctrl+E opens the document edit dialog
   </td>
   <td>OK</td>
+  <td><a href="https://github.com/jflesch/paperwork/issues/420">#420</a></td>
 </tr>
 
 <tr>
   <td>Deleting a document
   </td>
   <td>OK</td>
+  <td>OK 2015/12/10</td>
 </tr>
 
 </table>

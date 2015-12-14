@@ -624,21 +624,25 @@
   <tr>
     <td>Preview of a portrait page(s)</td>
     <td>OK</td>
+    <td>OK 2015/12/14</td>
   </tr>
 
   <tr>
     <td>Printing of a portrait page(s)</td>
     <td>OK</td>
+    <td>OK 2015/12/14</td>
   </tr>
 
   <tr>
     <td>Preview of a landscape page(s)</td>
     <td>OK</td>
+    <td>OK 2015/12/14</td>
   </tr>
 
   <tr>
     <td>Printing of a portrait landscape page(s)</td>
     <td>OK</td>
+    <td>OK 2015/12/14</td>
   </tr>
 
 </table>

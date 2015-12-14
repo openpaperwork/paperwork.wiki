@@ -660,36 +660,43 @@
 <tr>
   <td>Document export: available formats: PDF</td>
   <td>OK</td>
+  <td>OK 2015/12/14</td>
 </tr>
 
 <tr>
   <td>Document export: changing the quality update the preview + estimated size</td>
   <td>OK</td>
+  <td>OK 2015/12/14</td>
 </tr>
 
 <tr>
   <td>Document export: saving</td>
   <td>OK</td>
+  <td>KO 2015/12/14 ([<a href="/jflesch/paperwork/issues/422">422</a>])</td>
 </tr>
 
 <tr>
   <td>Page export: available formats: JPG, PNG</td>
   <td>OK</td>
+  <td>OK 2015/12/14</td>
 </tr>
 
 <tr>
   <td>Page export: changing the quality update the preview + estimated size</td>
   <td>OK</td>
+  <td>OK 2015/12/14</td>
 </tr>
 
 <tr>
   <td>Page export: changing the format update the preview</td>
   <td>OK</td>
+  <td>OK 2015/12/14</td>
 </tr>
 
 <tr>
   <td>Page export: saving</td>
   <td>OK</td>
+  <td>KO 2015/12/14 ([<a href="/jflesch/paperwork/issues/422">422</a>])</td>
 </tr>
 
 </table>

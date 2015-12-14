@@ -597,6 +597,7 @@
   <tr>
     <td>Redo OCR on the current document</td>
     <td>OK</td>
+    <td>OK 2015/12/14</td>
   </tr>
 
   <tr>

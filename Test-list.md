@@ -345,6 +345,12 @@
 </tr>
 
 <tr>
+  <td>End of scan &amp; Labels are guessed</td>
+  <td>OK</td>
+  <td></td>
+</tr>
+
+<tr>
   <td>End of scan &amp; OCR: The document is added in the document list and selected</td>
   <td>OK</td>
   <td>OK 2015/12/22</td>

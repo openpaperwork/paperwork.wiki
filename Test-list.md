@@ -543,7 +543,7 @@
   <td>Drag&amp;Drop: Moving pages from a document to a new one
   </td>
   <td></td>
-  <td>KO 2015/12/10 <a href="https://github.com/jflesch/paperwork/issues/419">[419]</a></td>
+  <td>OK 2015/12/22</td>
 </tr>
 
 <tr>

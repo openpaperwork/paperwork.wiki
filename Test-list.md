@@ -247,7 +247,7 @@
 <tr>
   <td>Ctrl-F: Jump to to the search text field + select the previous search</td>
   <td>OK</td>
-  <td>KO 2015/12/10 <a href="https://github.com/jflesch/paperwork/issues/414">[414]</a></td>
+  <td>OK 2015/12/22</td>
 </tr>
 
 <tr>

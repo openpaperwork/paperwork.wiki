@@ -568,7 +568,7 @@
   <td>Ctrl+E opens the document edit dialog
   </td>
   <td>OK</td>
-  <td><a href="https://github.com/jflesch/paperwork/issues/420">#420</a></td>
+  <td>OK 2015/12/22</td>
 </tr>
 
 <tr>

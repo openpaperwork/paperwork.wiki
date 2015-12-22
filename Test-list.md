@@ -676,7 +676,7 @@
 <tr>
   <td>Document export: saving</td>
   <td>OK</td>
-  <td>KO 2015/12/14 ([<a href="/jflesch/paperwork/issues/422">422</a>])</td>
+  <td>OK 2015/12/22</td>
 </tr>
 
 <tr>
@@ -700,7 +700,7 @@
 <tr>
   <td>Page export: saving</td>
   <td>OK</td>
-  <td>KO 2015/12/14 ([<a href="/jflesch/paperwork/issues/422">422</a>])</td>
+  <td>OK 2015/12/22</td>
 </tr>
 
 </table>

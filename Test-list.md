@@ -353,7 +353,7 @@
 <tr>
   <td>Labels are guessed</td>
   <td>OK</td>
-  <td></td>
+  <td>OK 2015/12/22</td>
 </tr>
 
 </table>

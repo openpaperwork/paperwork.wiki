@@ -25,7 +25,7 @@
   <td>Changing work directory:<br/>
   To check: When "Apply" is clicked, the new directory must be taken into account</td>
   <td>OK</td>
-  <td>KO 2015/12/10 <a href="https://github.com/jflesch/paperwork/issues/417">[417]</a></td>
+  <td>OK 2015/12/22</td>
 </tr>
 
 <tr>

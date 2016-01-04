@@ -100,3 +100,11 @@ Average accuracy of label prediction (global): 98%
 Average accuracy of label prediction (positive): 88%
 Average accuracy of label prediction (negative): 99%
 ```
+
+### Why a Gtk GUI instead of a web interface ?
+
+* Paperwork is designed to be as simple to install and use as possible. Web servers and web applications are *not* simple to install (yeah, I know, the dependency nightmare of Paperwork doesn't make it easy either as a Gtk GUI ... but package managers are supposed to take care of that).
+* I (jflesch) have no use for a web frontend (I sync my files with SparkleShare, and I can access them everywhere I need them). I don't develop features I don't use. Doing otherwise would be the best way to get regressions all the time.
+* With a web application, scanning is not an easy problem. You could use any scanner connected on the server side .. but it wouldn't make sense. You need to scan on the client side, and afaik, it would require a browser plugin.
+
+Feel free to make one if you want. We will gladly help you with any questions about Paperwork backend you might have.

@@ -31,6 +31,8 @@ If you installed Paperwork manually:
 
 (it's python-pip on some systems)
 
+If you installed many versions of these packages, you may have to run these commands many times.
+
 Note that there are other dependencies installed with Paperwork. However, python-pip can't detect and remove automatically unused dependencies. This is why you should use your distribution package(s) if possible.
 
 ### How to change the file browser used by Paperwork

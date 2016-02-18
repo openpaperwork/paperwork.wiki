@@ -2,7 +2,32 @@
 
 The easiest solution is usually to synchronize your documents across many machines. Tools like [ownCloud Desktop Client](https://owncloud.org/) or [SparkleShare](http://sparkleshare.org/) can do it (there are many others).
 
+When Paperwork is started, the first thing it does is checking if the documents have changed. If one of them do, it will update its index accordingly.
+
 However, please note that Paperwork doesn't crypt documents. So it is not advised to store your document in "the cloud" (Dropbox, Google Drive, etc). Doing so would make a private company able to access all the details of your private life far too easily.
+
+### How to crypt my documents ?
+
+GNU/Linux distributions include many tools to crypt whole directories.
+
+With Paperwork, there are 2 directories to crypt:
+- Your work directory (by default ```~/papers```)
+- The cache directory (```~/.local/share/paperwork```) (it contains index files from which the content of your documents could be partially recovered)
+
+#### Ecryptfs
+
+On GNU/Linux Debian and Ubuntu, you can easily create a directory ```Private``` in your home directory. This directory will be crypted using the password you use to connect when you start your computer. Just type ```ecryptfs-setup-private``` in a terminal to create it. You can then put the work directory of Paperwork in it.
+
+Once the directory has been created, you can also store Paperwork cache in it:
+
+```
+$ mv ~/.local/share/paperwork ~/Private/paperwork_cache
+$ ln -s ~/Private/paperwork_cache ~/.local/share/paperwork
+```
+
+### Encfs
+
+Encfs can also be used to created crypted directories easily. However, Encfs seems to have [some security weaknesses](https://en.wikipedia.org/wiki/EncFS#EncFS_1.8_security_concerns)
 
 
 ### How to import many PDF documents in one shot ?

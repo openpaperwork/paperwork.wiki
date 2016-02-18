@@ -1,6 +1,6 @@
 ### How to access my documents from many places ?
 
-The easiest solution is usually to synchronize your documents across many machines. Tools like [ownCloud Desktop Client](https://owncloud.org/) or [SparkleShare](http://sparkleshare.org/) can do it (there are many others).
+The easiest solution is usually to synchronize your documents across many machines. Tools like [ownCloud Desktop Client](https://owncloud.org/) or [SparkleShare](http://sparkleshare.org/) can do it (there are many others). Just tell them to sync the work directory of Paperwork (by default ```~/papers```, can be changed in the settings).
 
 When Paperwork is started, the first thing it does is checking if the documents have changed. If one of them do, it will update its index accordingly.
 
@@ -11,8 +11,8 @@ However, please note that Paperwork doesn't crypt documents. So it is not advise
 GNU/Linux distributions include many tools to crypt whole directories.
 
 With Paperwork, there are 2 directories to crypt:
-- Your work directory (by default ```~/papers```)
-- The cache directory (```~/.local/share/paperwork```) (it contains index files from which the content of your documents could be partially recovered)
+- Your work directory (by default ```~/papers```, can be changed in the settings)
+- The cache directory (```~/.local/share/paperwork```, cannot be changed) (it contains index files from which the content of your documents could be partially recovered)
 
 #### Ecryptfs
 

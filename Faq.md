@@ -25,9 +25,9 @@ $ mv ~/.local/share/paperwork ~/Private/paperwork_cache
 $ ln -s ~/Private/paperwork_cache ~/.local/share/paperwork
 ```
 
-### Encfs
+#### Encfs
 
-Encfs can also be used to created crypted directories easily. However, Encfs seems to have [some security weaknesses](https://en.wikipedia.org/wiki/EncFS#EncFS_1.8_security_concerns)
+Encfs can also be used to created crypted directories easily. However, Encfs seems to have [some security weaknesses](https://en.wikipedia.org/wiki/EncFS#EncFS_1.8_security_concerns).
 
 
 ### How to import many PDF documents in one shot ?

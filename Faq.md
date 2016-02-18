@@ -10,7 +10,7 @@ However, please note that Paperwork doesn't crypt documents. So it is not advise
 
 GNU/Linux distributions include many tools to crypt whole directories.
 
-With Paperwork, there are 2 directories to crypt:
+With Paperwork, there are 2 directories that should be crypted to protect your privacy:
 - Your work directory (by default ```~/papers```, can be changed in the settings)
 - The cache directory (```~/.local/share/paperwork```, cannot be changed) (it contains index files from which the content of your documents could be partially recovered)
 

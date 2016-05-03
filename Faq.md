@@ -93,8 +93,8 @@ Variant: I need feature X. Can I have it ?
 Basically, because the [SABDFL](http://en.wikipedia.org/wiki/Benevolent_Dictator_for_Life) (me) said so or just didn't have time to do the change yet :-)
 
 If you want something changed or improved, your options are:
-* [To open a ticket](https://github.com/jflesch/paperwork/issues/). Try to explain how doing things your way would **concretely** benefit Paperwork, its users, or even better, the [SABDFL](http://en.wikipedia.org/wiki/Benevolent_Dictator_for_Life). Please provide **realistic** examples and use cases. Even better : Make *me* want to do it [by making *me* want to use it](http://blog.codinghorror.com/usware-vs-themware/). See [issue #356](https://github.com/jflesch/paperwork/issues/356#issuecomment-67692268) for a very good example.
 * To send a patch. However, [please also open a ticket](https://github.com/jflesch/paperwork/issues/) first, so we can discuss the numerous use cases you're going to break.
+* [To open a ticket](https://github.com/jflesch/paperwork/issues/). Try to explain how doing things your way would **concretely** benefit Paperwork, its users, or even better, the [SABDFL](http://en.wikipedia.org/wiki/Benevolent_Dictator_for_Life). Please provide **realistic** examples and use cases. Even better : Make *me* want to do it [by making *me* want to use it](http://blog.codinghorror.com/usware-vs-themware/). See [issue #356](https://github.com/jflesch/paperwork/issues/356#issuecomment-67692268) for a very good example.
 
 Please keep in mind that you're not the only person using Paperwork. What you need may not be what others need.
 

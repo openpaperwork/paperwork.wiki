@@ -720,3 +720,31 @@
 </tr>
 
 </table>
+
+
+### Mouse
+
+<table>
+  <tr>
+    <th></th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <th>Tests</th>
+    <th>0.2</th>
+    <th>0.3.0</th>
+  </tr>
+
+<tr>
+  <td>Mouse scrolling with 3rd button</td>
+  <td>N/A</td>
+  <td>N/A</td>
+</tr>
+
+<tr>
+  <td>Zoom changed with Ctrl+Mouse wheel</td>
+  <td>N/A</td>
+  <td>N/A</td>
+</tr>
+
+</table>

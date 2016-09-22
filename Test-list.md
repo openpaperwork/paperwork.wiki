@@ -722,7 +722,7 @@
 </table>
 
 
-### Mouse
+### Mouse & Keyboard
 
 <table>
   <tr>
@@ -743,6 +743,12 @@
 
 <tr>
   <td>Zoom changed with Ctrl+Mouse wheel</td>
+  <td>N/A</td>
+  <td>N/A</td>
+</tr>
+
+<tr>
+  <td>Ctrl+PageUp / Ctrl+PageDown to browse documents</td>
   <td>N/A</td>
   <td>N/A</td>
 </tr>

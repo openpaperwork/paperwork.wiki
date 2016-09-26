@@ -719,6 +719,14 @@
   <td>OK 2015/12/22</td>
 </tr>
 
+<tr>
+  <td>Document export: multiple PDF exports in a folder</td>
+  <td>N/A</td>
+  <td>N/A</td>
+</tr>
+
+
+
 </table>
 
 

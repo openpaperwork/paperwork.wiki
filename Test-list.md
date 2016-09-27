@@ -1,1 +1,1 @@
-Moved to [the repository paperwork-tests](https://github.com/jflesch/paperwork-tests/raw/master/manual_tests.ods)
+Moved to [the repository paperwork-tests](https://github.com/jflesch/paperwork-tests/raw/unstable/manual_tests.ods)

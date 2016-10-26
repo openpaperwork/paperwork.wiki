@@ -18,15 +18,17 @@ Please write your emails **in English**.
 ### Bug trackers
 
 * [Paperwork's bug tracker](https://github.com/jflesch/paperwork/issues)
+* [Paperwork-backend's bug tracker](https://github.com/jflesch/paperwork-backend/issues)
 * [Pyinsane's bug tracker](https://github.com/jflesch/pyinsane/issues)
 * [PyOcr's bug tracker](https://github.com/jflesch/pyocr/issues)
+* [Libpillowfight's bug tracker](https://github.com/jflesch/libpillowfight/issues)
 
 This is the place to go if Paperwork (or Pyinsane or PyOcr) doesn't act as expected. This includes:
 * Uncatched exceptions
 * Crashes
 * Unexpected or confusing behaviors from the GUI
 
-If you don't know which bug tracker is the most appropriate, please use Paperwork's bug tracker. I'll redirect the ticket to one of the other bug trackers if required.
+If you don't know which bug tracker is the most appropriate, please use Paperwork's bug tracker. I'll move the ticket to one of the other bug trackers if required.
 
 Please write bug reports **in English**.
 

@@ -12,10 +12,10 @@ In every folder you have:
 
 * For image documents:
   * paper.&lt;X&gt;.jpg : A page in JPG format (X starts at 1)
-  * paper.&lt;X&gt;.words : A
+  * paper.&lt;X&gt;.words (optional) : A
     [hOCR](https://docs.google.com/document/d/1QQnIQtvdAC_8n92-LhwPcjtAUFwBlzE8EWnKAxlgVf0/preview)
-	file, containing all the words found on the page using the OCR.
-  * paper.&lt;X&gt;.thumb.jpg (optional) : A thumbnail version of the page (faster to load)
+	file, containing all the words found on the page using the OCR (optional, but required for indexing ; can be regenerated with the options "Redo OCR (...)").
+  * paper.&lt;X&gt;.thumb.jpg (optional, generated automatically) : A thumbnail version of the page (faster to load)
   * labels (optional) : a text file containing the labels applied on this document
   * extra.txt (optional) : extra keywords added by the user
 * For PDF documents:

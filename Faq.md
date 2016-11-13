@@ -4,19 +4,19 @@ The easiest solution is usually to synchronize your documents across many machin
 
 When Paperwork is started, the first thing it does is checking if the documents have changed. If one of them do, it will update its index accordingly.
 
-However, please note that Paperwork doesn't crypt documents. So it is not advised to store your document in "the cloud" (Dropbox, Google Drive, etc). Doing so would make a private company able to access all the details of your private life far too easily.
+However, please note that Paperwork doesn't encrypt documents. So it is not advised to store your document in "the cloud" (Dropbox, Google Drive, etc). Doing so would make a private company able to access all the details of your private life far too easily.
 
-### How to crypt my documents ?
+### How to encrypt my documents ?
 
-GNU/Linux distributions include many tools to crypt whole directories.
+GNU/Linux distributions include many tools to encrypt whole directories.
 
-With Paperwork, there are 2 directories that should be crypted to protect your privacy:
+With Paperwork, there are 2 directories that should be encrypted to protect your privacy:
 - Your work directory (by default ```~/papers```, can be changed in the settings)
 - The cache directory (```~/.local/share/paperwork```, cannot be changed) (it contains index files from which the content of your documents could be partially recovered)
 
 #### Ecryptfs
 
-On GNU/Linux Debian and Ubuntu, you can easily create a directory ```Private``` in your home directory. This directory will be crypted using the password you use to connect when you start your computer. Just type ```ecryptfs-setup-private``` in a terminal to create it. You can then put the work directory of Paperwork in it.
+On GNU/Linux Debian and Ubuntu, you can easily create a directory ```Private``` in your home directory. This directory will be encrypted using the password you use to connect when you start your computer. Just type ```ecryptfs-setup-private``` in a terminal to create it. You can then put the work directory of Paperwork in it.
 
 Once the directory has been created, you can also store Paperwork cache in it:
 
@@ -27,7 +27,7 @@ $ ln -s ~/Private/paperwork_cache ~/.local/share/paperwork
 
 #### Encfs
 
-Encfs can also be used to create crypted directories easily. However, Encfs seems to have [some security weaknesses](https://en.wikipedia.org/wiki/EncFS#EncFS_1.8_security_concerns).
+Encfs can also be used to create encrypted directories easily. However, Encfs seems to have [some security weaknesses](https://en.wikipedia.org/wiki/EncFS#EncFS_1.8_security_concerns).
 
 
 ### How to import many PDF documents in one shot ?

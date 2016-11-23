@@ -1,10 +1,12 @@
 ### How to access my documents from many places ?
 
-The easiest solution is usually to synchronize your documents across many machines. Tools like [ownCloud Desktop Client](https://owncloud.org/) or [SparkleShare](http://sparkleshare.org/) can do it (there are many others). Just tell them to sync the work directory of Paperwork (by default ```~/papers```, can be changed in the settings).
+The easiest solution is to store your work directory encrypted on a USB key or hard drive (beware, it may be stolen).
+
+The most convenient solution is usually to synchronize your documents across many machines. Tools like [ownCloud Desktop Client](https://owncloud.org/) or [SparkleShare](http://sparkleshare.org/) can do it (there are many others). Just tell them to sync the work directory of Paperwork (by default ```~/papers```, can be changed in the settings).
 
 When Paperwork is started, the first thing it does is checking if the documents have changed. If one of them do, it will update its index accordingly.
 
-However, please note that Paperwork doesn't encrypt documents. So it is not advised to store your document in "the cloud" (Dropbox, Google Drive, etc). Doing so would make a private company able to access all the details of your private life far too easily.
+However, please note that Paperwork doesn't encrypt documents. So it is not advised to store your document in "the cloud" (Dropbox, Google Drive, etc). Doing so would make private companies able to access all the details of your private life far too easily.
 
 ### How to encrypt my documents ?
 
@@ -82,31 +84,6 @@ xdg-mime default nautilus.desktop inode/directory
 ```
 xdg-mime default Thunar.desktop inode/directory
 ```
-
-
-### Why did you do X instead of Y ?
-
-Variant: Why haven't you implemented X ?
-
-Variant: I need feature X. Can I have it ?
-
-Basically, because the [SABDFL](http://en.wikipedia.org/wiki/Benevolent_Dictator_for_Life) (me) said so or just didn't have time to do the change yet :-)
-
-If you want something changed or improved, your options are:
-* To send a patch. However, [please also open a ticket](https://github.com/jflesch/paperwork/issues/) first, so we can discuss the numerous use cases you're going to break.
-* [To open a ticket](https://github.com/jflesch/paperwork/issues/). Try to explain how doing things your way would **concretely** benefit Paperwork, its users, or even better, the [SABDFL](http://en.wikipedia.org/wiki/Benevolent_Dictator_for_Life). Please provide **realistic** examples and use cases. Even better : Make *me* want to do it [by making *me* want to use it](http://blog.codinghorror.com/usware-vs-themware/). See [issue #356](https://github.com/jflesch/paperwork/issues/356#issuecomment-67692268) for a very good example.
-
-Please keep in mind that you're not the only person using Paperwork. What you need may not be what others need.
-
-Also, I'm doing this on my free time. In other words, I have a very limited amount of time I can spend on Paperwork. So weird or crazy (but valid) features may be delayed from version to version until the end of time.
-
-
-### Why can't X be configured ?
-
-Because if we added all the options everyone want, the settings dialog would look like [the space shuttle panel](http://www.enterprise-dashboard.com/img/cockpit-dashboard.jpg). I'm not going to design a crazy GUI like [the one](http://www.gurucoding.com/en/raspberry_pi_eclipse/images/eclipse_raspberry_pi_19.png) [of](http://swtswing.sourceforge.net/screenshots/images/EclipseWinL&F.png) [Eclipse](https://www.clear.rice.edu/comp310/Eclipse/Jigloo/screen_annotated.png).
-
-However, in the future, there may be hidden settings in the configuration file to accommodate weird requirements.
-
 
 ### How can I get statistics regarding my documents ?
 

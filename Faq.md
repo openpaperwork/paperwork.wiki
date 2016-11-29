@@ -1,3 +1,5 @@
+(part of this FAQ that are also relevant to Windows users [is being moved to OpenPaper.work](openpaper.work/helpdesk/kb/))
+
 ### How to access my documents from many places ?
 
 The easiest solution is to store your work directory encrypted on a USB key or hard drive (beware, it may be stolen).

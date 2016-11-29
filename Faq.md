@@ -1,4 +1,4 @@
-(part of this FAQ that are also relevant to Windows users [is being moved to OpenPaper.work](openpaper.work/helpdesk/kb/))
+(parts of this FAQ that are also relevant to Windows users [are being moved progressively to OpenPaper.work](openpaper.work/helpdesk/kb/))
 
 ### How to access my documents from many places ?
 

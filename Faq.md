@@ -1,5 +1,3 @@
-(parts of this FAQ that are also relevant to Windows users [are being moved progressively to OpenPaper.work](openpaper.work/helpdesk/kb/))
-
 ### How to access my documents from many places ?
 
 https://openpaper.work/fr/helpdesk/kb/3/

@@ -20,7 +20,7 @@ Please write your emails **in English**.
 ### Bug trackers
 
 * [Paperwork's bug tracker](https://github.com/jflesch/paperwork/issues)
-* [Paperwork-backend's bug tracker](https://github.com/jflesch/paperwork-backend/issues)
+* Paperwork-backend's bug tracker: Please use Paperwork's bug tracker
 * [Pyinsane's bug tracker](https://github.com/jflesch/pyinsane/issues)
 * [PyOcr's bug tracker](https://github.com/jflesch/pyocr/issues)
 * [Libpillowfight's bug tracker](https://github.com/jflesch/libpillowfight/issues)

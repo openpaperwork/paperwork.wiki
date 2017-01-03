@@ -1,5 +1,7 @@
 ### For users
 
+You may also find information on [OpenPaper.work](https://openpaper.work/helpdesk/kb/).
+
 * [Readme](https://github.com/jflesch/paperwork#readme)
 * [Updating](wiki/Update)
 * [FAQ/Tips](wiki/FAQ)

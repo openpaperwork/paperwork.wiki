@@ -58,4 +58,4 @@ You should use it if:
 * or you are not confident enough to write your message in English ; Tickets can be submitted in French on the helpdesk.
 * or you are just not sure whether you should use the mailing-list, the bug tracker, or the helpdesk.
 
-Note that [paying customers](https://openpaper.work/activation/) will get support before the others. General questions from non-paying customers may not get any reply at all.
+<del>Note that [paying customers](https://openpaper.work/activation/) will get support before the others. General questions from non-paying customers may not get any reply at all.</del>

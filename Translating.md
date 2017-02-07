@@ -8,8 +8,8 @@ There is a script included in the repository to help you.
 
 ```
 $ git clone https://github.com/jflesch/paperwork.git
-# git checkout unstable # or testing
 $ cd paperwork
+# git checkout unstable # or testing
 $ ./localize.sh upd-po
 ```
 

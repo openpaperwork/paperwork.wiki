@@ -1,4 +1,4 @@
-Your problems or your questions may interest other people. Please, **do not contact me by private message**. Please use the helpdesk, the mailing-list or the bug tracker. 
+Your problems or your questions may interest other people. Please, **do not contact me by private message**. Please use the mailing-list or the bug tracker. 
 
 
 ### Mailing list
@@ -46,16 +46,3 @@ Here is some information usually useful in a good bug report:
 * What GNU/Linux distribution are you using ?
 
 Additionally, the output of Paperwork in a terminal may be useful.
-
-
-### OpenPaper.work's helpdesk
-
-The [helpdesk](https://openpaper.work/helpdesk/) is the place to go by default.
-
-You should use it if:
-
-* you have general questions (support)
-* or you are not confident enough to write your message in English ; Tickets can be submitted in French on the helpdesk.
-* or you are just not sure whether you should use the mailing-list, the bug tracker, or the helpdesk.
-
-<del>Note that [paying customers](https://openpaper.work/activation/) will get support before the others. General questions from non-paying customers may not get any reply at all.</del>

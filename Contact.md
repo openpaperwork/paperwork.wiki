@@ -5,6 +5,9 @@ Your problems or your questions may interest other people. Please, **do not cont
 
 Beware: By default, [Google groups set your subscription to "no email"](https://productforums.google.com/forum/#!topic/apps/3OUlPmzKCi8).
 
+You can sign up via the web at:
+*https://groups.google.com/forum/#!forum/paperwork-gui/join
+
 [paperwork-gui@googlegroups.com](https://groups.google.com/d/forum/paperwork-gui)
 
 To subscribe without a google account, send an email to paperwork-gui+subscribe@googlegroups.com

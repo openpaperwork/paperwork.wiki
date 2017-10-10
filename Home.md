@@ -1,6 +1,6 @@
 ### For users
 
-You may also find information on [OpenPaper.work](https://openpaper.work/helpdesk/kb/).
+You may also find information in Paperwork itself. There is an integrated manual (Application Menu -> Help -> User manual).
 
 * [Readme](https://github.com/jflesch/paperwork#readme)
 * [Updating](wiki/Update)

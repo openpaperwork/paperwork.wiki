@@ -1,4 +1,4 @@
-Your problems or your questions may interest other people. Please, **do not contact me (Jflesch) by private message**. Please use the mailing-list or the [bug tracker](#Bug trackers).
+Your problems or your questions may interest other people. Please, **do not contact me (Jflesch) by private message**. Please use the mailing-list or the bug tracker.
 
 
 ### Mailing list
@@ -10,7 +10,7 @@ You can sign up via the web at:
 
 [paperwork-gui@googlegroups.com](https://groups.google.com/d/forum/paperwork-gui)
 
-To subscribe without a google account, send an email to paperwork-gui+subscribe@googlegroups.com
+To subscribe without a Google account, send an email to paperwork-gui+subscribe@googlegroups.com
 
 This is the place to go if:
 * you have any questions regarding Paperwork, Pyocr, or Pyinsane, etc

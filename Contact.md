@@ -35,9 +35,9 @@ This is the place to go if Paperwork (or Pyinsane or PyOcr) doesn't act as expec
 * Unexpected or confusing behaviors from the GUI
 * Feature requests (please make it as specific, clear and detailed as possible)
 
-If you don't know which bug tracker is the most appropriate, please use Paperwork's bug tracker. I'll move the ticket to one of the other bug trackers if required.
+If you don't know which bug tracker is the most appropriate, please use Paperwork's bug tracker. I'll create others tickets in other bug trackers if required.
 
-Please write bug reports **in English**.
+Please write bug reports or feature requests **in English**.
 
 Here is some information usually useful in a good bug report:
 

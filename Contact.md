@@ -41,12 +41,14 @@ Please write bug reports or feature requests **in English**.
 
 Here is some information usually useful in a good bug report:
 
-* How to reproduce the problem ?
-* What is the expected behavior ?
-* What behavior did you get ?
-* What version of Paperwork are you using ? (stable / testing / unstable)
-* When run in a terminal, is there any uncatched Python exception raised ?
-* How did you install Paperwork ? (virtualenv / setup.py / distribution package)
-* What GNU/Linux distribution are you using ?
+* What is the problem ?
+  * How to reproduce the problem ?
+  * What was the expected result ?
+  * What result did you get ?
+* Diagnostic info:
+  * What version of Paperwork are you using ? (stable / testing / unstable)
+  * How did you install Paperwork ? (virtualenv / setup.py / distribution package)
+  * What GNU/Linux distribution are you using ?
+  * Please attach the [diagnostic output](https://openpaper.work/helpdesk/kb/2/)
 
 Additionally, the output of Paperwork in a terminal may be useful.

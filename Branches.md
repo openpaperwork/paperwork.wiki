@@ -1,8 +1,10 @@
+Paperwork follows the [GitFlow branching model](http://nvie.com/posts/a-successful-git-branching-model/).
+
 Permanent branch:
-* stable : always match the last released version of Paperwork. Only documentation updates and **safe** bugfixes are allowed on this branch. Minor versions come from this branch. Please **do not** send me changes for this branch. Send them for the branch unstable or testing, and I will backport them if required.
+* master : always match the last released version of Paperwork + some extra bugfixes. Only documentation updates and **safe** bugfixes are allowed on this branch. Minor versions come from this branch. Please **do not** send me changes for this branch. Send them for the branch develop, and I will backport them if required.
+* unstable : where new features, cleanup, etc go.
 
 Semi-permanent branches:
-* testing : the next version of Paperwork, during its testing phase. No new feature is allowed. Only bugfixes, translations and documentation updates.
-* unstable : where new functionalities go.
+* release-xxxx : the next version of Paperwork, during its testing phase. No new feature is allowed. Only bugfixes, translations and documentation updates.
 
-Bugfixes go in the branch unstable and testing before going in the branch stable.
+Bugfixes usually go in the branch develop before going in the branches release-xxx and master.

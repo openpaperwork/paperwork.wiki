@@ -26,10 +26,10 @@ Please write your emails **in English**.
 * [Paperwork's bug tracker](https://github.com/jflesch/paperwork/issues)
 * Paperwork-backend's bug tracker: Please use Paperwork's bug tracker
 * [Pyinsane's bug tracker](https://github.com/jflesch/pyinsane/issues)
-* [PyOcr's bug tracker](https://github.com/jflesch/pyocr/issues)
+* [PyOCR's bug tracker](https://github.com/jflesch/pyocr/issues)
 * [Libpillowfight's bug tracker](https://github.com/jflesch/libpillowfight/issues)
 
-This is the place to go if Paperwork (or Pyinsane or PyOcr) doesn't act as expected. This includes:
+This is the place to go if Paperwork (or Pyinsane or PyOCR) doesn't act as expected. This includes:
 * Uncatched exceptions
 * Crashes
 * Unexpected or confusing behaviors from the GUI

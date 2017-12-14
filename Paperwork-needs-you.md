@@ -35,6 +35,8 @@ I (Jflesch) also try to keep configurations and settings to a strict minimum to 
 Paperwork is much nicer to look at in your native language, and it can always use more translations.
 Unfortunately, at the moment, [translating Paperwork requires Linux, some basic knowledge of the shell and Git](https://github.com/openpaperwork/paperwork/wiki/Translating).
 
+Documentation can be translated too (example: [intro.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro.lyx) -> [intro_fr.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro_fr.lyx)).
+
 Main contributors:
 * English (default): [Jflesch](https://github.com/jflesch)
 * French: [Jflesch](https://github.com/jflesch)
@@ -42,6 +44,14 @@ Main contributors:
 
 
 ### Documentation writer
+
+Paperwork has a documentation embedded. It is written with [Lyx](https://www.lyx.org/).
+
+* [Introduction to Paperwork](https://github.com/openpaperwork/paperwork/blob/master/doc/intro.lyx)
+* [User Manual](https://github.com/openpaperwork/paperwork/blob/master/doc/usage.lyx)
+
+While the introduction won't probably change often, the user manual is far from complete. There are empty sections, and probably a lot of sections we haven't thought of yet.
+
 
 ### Distribution packagers
 

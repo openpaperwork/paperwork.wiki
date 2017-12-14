@@ -2,6 +2,9 @@
 
 As any other open-source project, Paperwork needs all the help it can get. Of course code contributions are welcome, but there are many other tasks where anyone can help.
 
+If you want to help, [feel free to come chat with us](https://github.com/openpaperwork/paperwork/wiki/Contact#mailing-list). Whatever way you choose to contribute, we will ask just you to keep an eye on [Paperwork's mailing-list](https://github.com/openpaperwork/paperwork/wiki/Contact#mailing-list).
+
+
 ### Code contributor
 
 Main contributor: [Jflesch](https://github.com/jflesch/)
@@ -10,31 +13,33 @@ The most obvious way to contribute, but not the easiest one.
 
 Paperwork has no clear road map, and it is on purpose: Paperwork has and will evolve based on features for which people are willing to contribute time. Each developer is free to have its own road map.
 
-There are a few rules however:
-* Paperwork is made to be *simple* to use (think simple enough that your own grandmother could install and use it)
-* Paperwork is opensource software (GPLv3+)
-* Paperwork has quality standards:
-  * Your contribution must and will be reviewed (most likely by me, Jflesch)
-  * It must respect the [PEP8](https://www.python.org/dev/peps/pep-0008/) (use the command line 'pep8')
-  * You must not break existing features. You're strongly encouraged to discuss the changes you want to make beforehand (on the bug tracker, the mailing-list or IRC).
-
-Same rules apply for all the libraries in Openpaperwork: PyOCR, Pyinsane, etc.
+However beware [there are a few rules to follow](https://github.com/openpaperwork/paperwork/wiki/Coding-rules)..
 
 If you're looking for a place to start, the [bug tracker](https://github.com/openpaperwork/paperwork/issues) is full of bugs to fix and crazy ideas to implement :-). Beware that tickets with the label 'to study' must be discussed further first before starting writing code.
 
-If you need help for anything, please do come chat (either on the mailing-list or IRC). We will gladly do our best to help you.
+If you need help for anything, don't hesitate to ask either on the mailing-list or IRC. We will gladly do our best to help you.
 
 
-### UX designer
+### UX and UI designer
 
 Main contributor: [Mjourdan](https://github.com/mjourdan)
 
-### Translator
+A long time ago, Mjourdan has opened a ticket [full of suggestions to improve the user interface of Paperwork](https://github.com/openpaperwork/paperwork/issues/356). This ticket was full of good ideas. It has also shown that making mock-ups before implementing anything is a *really* good idea ;-)
+
+Paperwork tries to follow [Gnome HIG Guidelines](https://developer.gnome.org/hig/stable/) as much as possible.
+I (Jflesch) also try to keep configurations and settings to a strict minimum to keep things dead simple.
+
+
+### Translators
+
+Paperwork is much nicer to look at in your native language, and it can always use more translations.
+Unfortunately, at the moment, [translating Paperwork requires Linux, some basic knowledge of the shell and Git](https://github.com/openpaperwork/paperwork/wiki/Translating).
 
 Main contributors:
-* English (default): [Jflesch](https://github.com/jflesch/)
-* French: [Jflesch](https://github.com/jflesch/)
+* English (default): [Jflesch](https://github.com/jflesch)
+* French: [Jflesch](https://github.com/jflesch)
 * German: [Mirodin](https://github.com/Mirodin)
+
 
 ### Documentation writer
 

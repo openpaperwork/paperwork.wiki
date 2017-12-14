@@ -52,3 +52,11 @@ Here is some information usually useful in a good bug report:
   * Please attach the [diagnostic output](https://openpaper.work/helpdesk/kb/2/)
 
 Additionally, the output of Paperwork in a terminal may be useful.
+
+
+### IRC
+
+Feel free to come chat a bit ! :-)
+
+Server: chat.freenode.net ; Port: 6697 (SSL)
+Channel: #openpaperwork

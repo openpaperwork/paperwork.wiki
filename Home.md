@@ -17,8 +17,9 @@ You may also find information in Paperwork itself. There is an integrated manual
   * [File import (PDF, JPEG, etc)](wiki/File-import)
   * [Doc and page export (PDF, JPEG, etc)](wiki/Doc-and-page-export)
 
-### For developers
+### For contributors
 
+* [Paperwork needs you !](wiki/Contributing)
 * [Translating](wiki/Translating)
 * [Coding rules](wiki/Coding-rules)
 * [Debug](wiki/Debug)

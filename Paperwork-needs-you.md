@@ -35,12 +35,11 @@ I (Jflesch) also try to keep configurations and settings to a strict minimum to 
 Paperwork is much nicer to look at in your native language, and it can always use more translations.
 Unfortunately, at the moment, [translating Paperwork requires Linux, some basic knowledge of the shell and Git](https://github.com/openpaperwork/paperwork/wiki/Translating).
 
-Documentation can be translated too (example: [intro.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro.lyx) -> [intro_fr.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro_fr.lyx)).
-
 The best time to translate Paperwork is when it enters testing phase: Before each important release, there is a test phase of about one month. This phase is announced on the mailing-list.
 
 Note that the UI will keep changing after your first translations, and they will need to be updated. Since it's better to have no UI translations at all than incomplete UI translations, unmaintained translations will be removed.
 
+Documentation can be translated too (example: [intro.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro.lyx) -> [intro_fr.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro_fr.lyx)).
 
 Main contributors:
 * English (default): [Jflesch](https://github.com/jflesch)

@@ -37,6 +37,11 @@ Unfortunately, at the moment, [translating Paperwork requires Linux, some basic 
 
 Documentation can be translated too (example: [intro.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro.lyx) -> [intro_fr.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro_fr.lyx)).
 
+The best time to translate Paperwork is when it enters testing phase: Before each important release, there is a test phase of about one month. This phase is announced on the mailing-list.
+
+Note that the UI will keep changing after your first translations, and they will need to be updated. Since it's better to have no UI translations at all than incomplete UI translations, unmaintained translations will be removed.
+
+
 Main contributors:
 * English (default): [Jflesch](https://github.com/jflesch)
 * French: [Jflesch](https://github.com/jflesch)
@@ -54,6 +59,9 @@ While the introduction won't probably change often, the user manual is far from 
 
 
 ### Distribution packagers
+
+
+
 
 ### Web designer
 

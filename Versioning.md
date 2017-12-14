@@ -3,14 +3,17 @@ Version have the following syntax: &lt;M&gt;[.&lt;m&gt;[.&lt;U&gt;[-&lt;extra&gt
 ## M = Major version
 
 Major changes made / product completed.
+On libraries, it means completely incompatible API with the previous version.
 
 ## m = minor version
 
 Minor changes made.
+On libraries, it means new major features have been added, but API should remain compatible.
 
 ## U = update version
 
-Only bugfixes
+Only bugfixes or very minor features.
+
 
 ## Extra
 

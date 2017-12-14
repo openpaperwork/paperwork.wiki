@@ -74,4 +74,14 @@ New releases of Paperwork or any of its dependencies are announced on the mailin
 
 ### Web designer
 
+I (Jflesch) made the design of [openpaper.work]. Let's face it .. it's ugly.
+So if you think you can do better, please, by all means, do ! :-)
+
+
 ### Sysadmin
+
+[Openpaper.work] is hosted on a dedicated server. This server also updates each night the Flatpak repository.
+
+There are [many evolutions that would benefit Paperwork development](https://github.com/openpaperwork/paperwork/issues?q=is%3Aissue+is%3Aopen+label%3Ainfrastructure).
+
+At some point in the future, it is my hope [that Paperwork will be hosted on gnome.org and maybe even become part of Gnome](https://github.com/openpaperwork/paperwork/issues/627). But joining Gnome will also imply migrating to Gnome's infrastructure (Gitlab, Damn Lies, etc) as much as possible.

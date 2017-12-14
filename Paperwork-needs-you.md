@@ -4,11 +4,22 @@ As any other open-source project, Paperwork needs all the help it can get. Of co
 
 ### Code contributor
 
+Main contributor: [Jflesch](https://github.com/jflesch/)
+
 ### UX designer
+
+Main contributor: [Mjourdan](https://github.com/mjourdan)
 
 ### Translator
 
+Main contributors:
+* English (default): [Jflesch](https://github.com/jflesch/)
+* French: [Jflesch](https://github.com/jflesch/)
+* German: [Mirodin](https://github.com/Mirodin)
+
 ### Documentation writer
+
+### Distribution packagers
 
 ### Web designer
 

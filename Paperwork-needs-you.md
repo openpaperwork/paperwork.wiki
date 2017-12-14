@@ -2,7 +2,7 @@
 
 As any other open-source project, Paperwork needs all the help it can get. Of course code contributions are welcome, but there are many other tasks where anyone can help.
 
-If you want to help, [feel free to come chat with us](https://github.com/openpaperwork/paperwork/wiki/Contact#mailing-list). Whatever way you choose to contribute, we will ask just you to keep an eye on [Paperwork's mailing-list](https://github.com/openpaperwork/paperwork/wiki/Contact#mailing-list).
+If you want to help, [feel free to come chat with us](https://github.com/openpaperwork/paperwork/wiki/Contact#mailing-list). Whatever way you choose to contribute, we will just ask you to keep an eye on [Paperwork's mailing-list](https://github.com/openpaperwork/paperwork/wiki/Contact#mailing-list).
 
 
 ### Code contributor

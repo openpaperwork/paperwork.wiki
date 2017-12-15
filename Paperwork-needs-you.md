@@ -79,7 +79,16 @@ So if you think you can do better, please, by all means, do ! :-)
 
 ### Sysadmin
 
-[Openpaper.work] is hosted on a dedicated server. This server also updates each night the Flatpak repository.
+[Openpaper.work](https://openpaper.work) is hosted on a dedicated server. This server also updates each night the Flatpak repository.
+The following are used on the server at the moment:
+* GNU/Linux Debian
+* LXC containers
+* Iptables
+* Apache2
+* [Python 3 + Django](https://github.com/openpaperwork/openpaper.work)
+* Flatpak-builder
+* Cron
+* Postfix
 
 There are [many evolutions that would benefit Paperwork development](https://github.com/openpaperwork/paperwork/issues?q=is%3Aissue+is%3Aopen+label%3Ainfrastructure).
 

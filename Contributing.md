@@ -2,7 +2,7 @@
 
 <img src="http://www.riverlandwine.com.au/images/News/323_wgga.png" width="320" height="170" />
 
-As any other open-source project, Paperwork needs all the help it can get. Of course code contributions are welcome, but there are many other tasks where anyone can help.
+As any other open-source project, Paperwork needs all the help it can get. Of course code contributions are welcome, but there are many other ways to help.
 
 If you want to help, [feel free to come chat with us](https://github.com/openpaperwork/paperwork/wiki/Contact#mailing-list).
 

@@ -54,6 +54,8 @@ Note that the UI will keep changing after your first translations, and they will
 
 Documentation can be translated too (example: [intro.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro.lyx) -> [intro_fr.lyx](https://github.com/openpaperwork/paperwork/blob/master/doc/intro_fr.lyx)).
 
+[Openpaper.work](https://github.com/openpaperwork/openpaper.work) can be [translated too](https://docs.djangoproject.com/fr/1.11/topics/i18n/translation/).
+
 Main contributors:
 * English (default): [Jflesch](https://github.com/jflesch)
 * French: [Jflesch](https://github.com/jflesch)

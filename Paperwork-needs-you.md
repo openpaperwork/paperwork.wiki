@@ -11,9 +11,9 @@ Main contributor: [Jflesch](https://github.com/jflesch/)
 
 The most obvious way to contribute, but not the easiest one.
 
-Paperwork has no clear road map, and it is on purpose: Paperwork has and will evolve based on features for which people are willing to contribute time. Each developer is free to have its own road map.
+Paperwork has no clear road map: Paperwork has and will evolve based on features for which people are willing to contribute time. Each developer is free to have its own road map.
 
-However beware [there are a few rules to follow](https://github.com/openpaperwork/paperwork/wiki/Coding-rules)..
+If you choose to contribute code, beware [there are a few rules to follow](https://github.com/openpaperwork/paperwork/wiki/Coding-rules).
 
 If you're looking for a place to start, the [bug tracker](https://github.com/openpaperwork/paperwork/issues) is full of bugs to fix and crazy ideas to implement :-). Beware that tickets with the label 'to study' must be discussed further first before starting writing code.
 

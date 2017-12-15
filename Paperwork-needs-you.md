@@ -34,6 +34,8 @@ I (Jflesch) also try to keep configurations and settings to a strict minimum to 
 Before every important release of Paperwork, there is a testing phase (release candidate). This phase lasts about 1 month. While there are [some automated tests](https://github.com/openpaperwork/paperwork-tests), most of the tests are unfortunately [manual tests](https://github.com/openpaperwork/paperwork-tests/blob/master/manual_tests.csv).
 In a perfect world, Paperwork tests should be run on all possible platforms and distributions.
 
+Testing phases are announce on the mailing-list.
+
 Main testers:
 * Linux/Flatpak/Gnome tester: [Jflesch](https://github.com/jflesch/)
 * Linux/Debian/Gnome tester: [Jflesch](https://github.com/jflesch/)

@@ -76,6 +76,8 @@ New releases of Paperwork or any of its dependencies are announced on the mailin
 I (Jflesch) made the design of [openpaper.work]. Let's face it .. it's ugly.
 So if you think you can do better, please, by all means, do ! :-)
 
+If you can update the [Django templates](https://github.com/openpaperwork/openpaper.work) yourself, it's even better.
+
 
 ### Sysadmin
 

@@ -29,6 +29,17 @@ A long time ago, Mjourdan has opened a ticket [full of suggestions to improve th
 Paperwork tries to follow [Gnome HIG Guidelines](https://developer.gnome.org/hig/stable/) as much as possible.
 I (Jflesch) also try to keep configurations and settings to a strict minimum to keep things dead simple.
 
+### Testers
+
+Before every important release of Paperwork, there is a testing phase (release candidate). This phase lasts about 1 month. While there are [some automated tests](https://github.com/openpaperwork/paperwork-tests), most of the tests are unfortunately [manual tests](https://github.com/openpaperwork/paperwork-tests/blob/master/manual_tests.csv).
+In a perfect world, Paperwork tests should be run on all possible platforms and distributions.
+
+Main testers:
+* Linux/Flatpak/Gnome tester: [Jflesch](https://github.com/jflesch/)
+* Linux/Debian/Gnome tester: [Jflesch](https://github.com/jflesch/)
+* Linux/Ubuntu/Unity tester: ?
+* Windows tester: ?
+
 
 ### Translators
 
@@ -69,6 +80,15 @@ The following libraries and program must be packaged:
 - [Paperwork (GUI)](https://github.com/openpaperwork/paperwork)
 
 New releases of Paperwork or any of its dependencies are announced on the mailing-list. If you decide to package Paperwork, please keep an eye on the mailing-list.
+
+Packagers:
+* Linux/ArchLinux: [StreakyCobra](https://github.com/StreakyCobra)
+* Linux/Debian | Linux/Ubuntu: ?
+* Linux/Fedora: ?
+* Linux/Flatpak: [Jflesch](https://github.com/jflesch/)
+* Linux/Gentoo: [Voyageur](https://github.com/voyageur)
+* FreeBSD: ?
+* Windows: [Jflesch](https://github.com/jflesch/)
 
 
 ### Web designer

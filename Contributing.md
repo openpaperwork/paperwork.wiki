@@ -29,7 +29,7 @@ Main contributor: [Mjourdan](https://github.com/mjourdan)
 A long time ago, Mjourdan has opened a ticket [full of suggestions to improve the user interface of Paperwork](https://github.com/openpaperwork/paperwork/issues/356). This ticket was full of good ideas. It has also shown that making mock-ups before implementing anything is a *really* good idea ;-)
 
 Paperwork tries to follow [Gnome HIG Guidelines](https://developer.gnome.org/hig/stable/) as much as possible.
-I (Jflesch) also try to keep configurations and settings to a strict minimum to keep things dead simple.
+I (Jflesch) also try to keep configuration and settings to a strict minimum to keep things dead simple.
 
 
 ### Testers

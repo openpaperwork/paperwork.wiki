@@ -31,12 +31,8 @@ A long time ago, Mjourdan has opened a ticket [full of suggestions to improve th
 Paperwork tries to follow [Gnome HIG Guidelines](https://developer.gnome.org/hig/stable/) as much as possible.
 I (Jflesch) also try to keep configurations and settings to a strict minimum to keep things dead simple.
 
+
 ### Testers
-
-Before every important release of Paperwork, there is a testing phase (release candidate). This phase lasts about 1 month. While there are [some automated tests](https://github.com/openpaperwork/paperwork-tests), most of the tests are unfortunately [manual tests](https://github.com/openpaperwork/paperwork-tests/blob/master/manual_tests.csv).
-In a perfect world, Paperwork tests should be run on all possible platforms and distributions.
-
-Testing phases are announce on the mailing-list.
 
 Main testers:
 * Linux/Flatpak/Gnome tester: [Jflesch](https://github.com/jflesch/)
@@ -44,8 +40,18 @@ Main testers:
 * Linux/Ubuntu/Unity tester: ?
 * Windows tester: ?
 
+Before every important release of Paperwork, there is a testing phase (release candidate). This phase lasts about 1 month. While there are [some automated tests](https://github.com/openpaperwork/paperwork-tests), most of the tests are unfortunately [manual tests](https://github.com/openpaperwork/paperwork-tests/blob/master/manual_tests.csv).
+In a perfect world, Paperwork tests should be run on all possible platforms and distributions.
+
+Testing phases are announce on the mailing-list.
+
 
 ### Translators
+
+Main contributors:
+* English (default): [Jflesch](https://github.com/jflesch)
+* French: [Jflesch](https://github.com/jflesch)
+* German: [Mirodin](https://github.com/Mirodin)
 
 Paperwork is much nicer to look at in your native language, and it can always use more translations.
 Unfortunately, at the moment, [translating Paperwork requires Linux, some basic knowledge of the shell and Git](https://github.com/openpaperwork/paperwork/wiki/Translating).
@@ -58,11 +64,6 @@ Documentation can be translated too (example: [intro.lyx](https://github.com/ope
 
 [Openpaper.work](https://github.com/openpaperwork/openpaper.work) can be [translated too](https://docs.djangoproject.com/fr/1.11/topics/i18n/translation/).
 
-Main contributors:
-* English (default): [Jflesch](https://github.com/jflesch)
-* French: [Jflesch](https://github.com/jflesch)
-* German: [Mirodin](https://github.com/Mirodin)
-
 
 ### Documentation writer
 
@@ -74,7 +75,16 @@ Paperwork has a documentation embedded. It is written with [Lyx](https://www.lyx
 While the introduction won't probably change often, the user manual is far from complete. There are empty sections, and probably a lot of sections we haven't thought of yet.
 
 
-### Distribution packagers
+### Distribution package maintainer
+
+Maintainers:
+* Linux/ArchLinux: [StreakyCobra](https://github.com/StreakyCobra)
+* Linux/Debian | Linux/Ubuntu: ?
+* Linux/Fedora: ?
+* Linux/Flatpak: [Jflesch](https://github.com/jflesch/)
+* Linux/Gentoo: [Voyageur](https://github.com/voyageur)
+* FreeBSD: ?
+* Windows: [Jflesch](https://github.com/jflesch/)
 
 Paperwork intends to be as simple to use as possible. To make its installation as simple as possible, Paperwork must be packaged in GNU/Linux distributions (Flatpak is still to hard to use for my grandmother).
 
@@ -86,15 +96,6 @@ The following libraries and program must be packaged:
 - [Paperwork (GUI)](https://github.com/openpaperwork/paperwork)
 
 New releases of Paperwork or any of its dependencies are announced on the mailing-list. If you decide to package Paperwork, please keep an eye on the mailing-list.
-
-Packagers:
-* Linux/ArchLinux: [StreakyCobra](https://github.com/StreakyCobra)
-* Linux/Debian | Linux/Ubuntu: ?
-* Linux/Fedora: ?
-* Linux/Flatpak: [Jflesch](https://github.com/jflesch/)
-* Linux/Gentoo: [Voyageur](https://github.com/voyageur)
-* FreeBSD: ?
-* Windows: [Jflesch](https://github.com/jflesch/)
 
 
 ### Web designer

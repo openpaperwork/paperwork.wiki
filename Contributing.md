@@ -108,7 +108,7 @@ If you can update the [Django templates](https://github.com/openpaperwork/openpa
 
 ### Sysadmin
 
-Important note: For this job specifically, someone who has already been with the project for some time would be preferred. Trust is really important here.
+Important note: For this job specifically, someone who has already been actively following the project for some time would be preferred. Trust is really important here.
 
 [Openpaper.work](https://openpaper.work) is hosted on a dedicated server. This server also updates each night the Flatpak repository.
 Here are some of the piece of software currently used on the server:

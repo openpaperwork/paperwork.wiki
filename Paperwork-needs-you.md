@@ -104,7 +104,7 @@ If you can update the [Django templates](https://github.com/openpaperwork/openpa
 ### Sysadmin
 
 [Openpaper.work](https://openpaper.work) is hosted on a dedicated server. This server also updates each night the Flatpak repository.
-The following are used on the server at the moment:
+Here are some of the piece of software currently used on the server:
 * GNU/Linux Debian
 * LXC containers
 * Iptables

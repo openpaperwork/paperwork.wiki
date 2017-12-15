@@ -122,3 +122,8 @@ Here are some of the piece of software currently used on the server:
 There are [many evolutions that would benefit Paperwork development](https://github.com/openpaperwork/paperwork/issues?q=is%3Aissue+is%3Aopen+label%3Ainfrastructure).
 
 At some point in the future, it is my hope [that Paperwork will be hosted on gnome.org and maybe even become part of Gnome](https://github.com/openpaperwork/paperwork/issues/627). But joining Gnome will also imply migrating to Gnome's infrastructure (Gitlab, Damn Lies, etc) as much as possible.
+
+
+### Others
+
+This list is non-exhaustive. If you have other ideas to help improve Paperwork, please feel free to do it :-)

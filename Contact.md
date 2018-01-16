@@ -58,5 +58,4 @@ Additionally, the output of Paperwork in a terminal may be useful.
 
 Feel free to come chat a bit ! :-)
 
-Server: chat.freenode.net ; Port: 6697 (SSL)
-Channel: #openpaperwork
+[Server: chat.freenode.net ; Port: 6697 (SSL) ; Channel: #openpaperwork](https://webchat.freenode.net/?channels=#openpaperwork)

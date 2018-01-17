@@ -49,7 +49,7 @@ Here is some information usually useful in a good bug report:
   * What version of Paperwork are you using ? (stable / testing / unstable)
   * How did you install Paperwork ? (virtualenv / setup.py / distribution package)
   * What GNU/Linux distribution are you using ?
-  * Please attach the [diagnostic output](wiki/diagnostic)
+  * Please attach the [diagnostic output](diagnostic)
 
 Additionally, the output of Paperwork in a terminal may be useful.
 

@@ -7,7 +7,7 @@
 * Please try to maintain your contributions (fix bug reported by other users, etc).
 * [Please try to have one change per commit](https://www.freshconsulting.com/atomic-commits/).
 * If you see a piece of code that doesn't follow these rules, feel free to make a cleanup commit to fix it. Please do not mix cleanups with other changes.
-* All commits goes to the branch 'develop'. I (Jflesch) will cherry-pick them in master or release branches if required.
+* All commits go to the branch 'develop'. I (Jflesch) will cherry-pick them in master or release branches if required.
 * If you add new dependencies, please update:
   * `setup.py`: for Python dependencies
   * `src/paperwork/deps.py`: frontend ; for non-Python dependencies

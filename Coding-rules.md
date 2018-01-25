@@ -9,7 +9,11 @@
 * [One change per commit](https://www.freshconsulting.com/atomic-commits/).
 * If you see a piece of code that doesn't follow these rules, feel free to make a cleanup commit to fix it. Please do not mix cleanups with other changes.
 * All commits goes to the branch 'develop'. I (Jflesch) will cherry-pick them in master or release branches if required.
-* If you add new dependencies, please update `setup.py` (for Python dependencies), `src/paperwork/deps.py` (frontend ; for non-Python dependencies), `paperwork-backend/deps.py` (backend ; for non-Python dependencies) and `flatpak/develop.json` accordingly.
+* If you add new dependencies, please update:
+  * `setup.py`: for Python dependencies
+  * `src/paperwork/deps.py`: frontend ; for non-Python dependencies
+  * `paperwork-backend/deps.py`: backend ; for non-Python dependencies
+  * `flatpak/develop.json`: To test your changes, you can generate standalone Paperwork Flatpak bundles with "cd flatpak ; make bundles" (it's quite long ; beware it will use your local .json but will package Paperwork from Github).
 
 Same rules apply for all the libraries in Openpaperwork: PyOCR, Pyinsane, etc.
 

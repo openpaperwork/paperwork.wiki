@@ -13,7 +13,7 @@
   * `setup.py`: for Python dependencies
   * `src/paperwork/deps.py`: frontend ; for non-Python dependencies
   * `paperwork-backend/deps.py`: backend ; for non-Python dependencies
-  * `flatpak/develop.json`: To test your changes, you can generate standalone Paperwork Flatpak bundles with "cd flatpak ; make bundles" (it's quite long ; beware it will use your local .json but will package Paperwork from Github).
+  * `flatpak/develop.json`: To test your changes, you can generate standalone Paperwork Flatpak bundles with "cd flatpak ; make bundles" (it's quite long ; beware it will use your local `develop.json` but will package Paperwork from Github).
 
 Same rules apply for all the libraries in Openpaperwork: PyOCR, Pyinsane, etc.
 

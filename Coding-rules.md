@@ -1,10 +1,9 @@
 * Paperwork is made to be *simple* to use (think simple enough that your own grandmother could install and use it)
 * Paperwork is open-source software (GPLv3+)
-* Paperwork has quality standards:
-  * It must respect the [PEP8](https://www.python.org/dev/peps/pep-0008/) (you can use the command 'pep8' to check your changes)
-  * You must not break existing features. You're strongly encouraged to discuss the changes you want to make beforehand (on the bug tracker, the mailing-list or IRC).
-  * Your contribution must be maintainable: It must be clear enough that somebody else can maintain. If it is a complicated piece of code, comment it.
-  * Your contribution must and will be reviewed (most likely by me, Jflesch)
+* Your changes must respect the [PEP8](https://www.python.org/dev/peps/pep-0008/) (you can use the command 'pep8' to check your changes)
+* You must not break existing features. You're strongly encouraged to discuss the changes you want to make beforehand (on the bug tracker, the mailing-list or IRC).
+* Your contribution must be maintainable: It must be clear enough that somebody else can maintain. If it is a complicated piece of code, please comment it as clearly as possible.
+* Your contribution must and will be reviewed (most likely by me, Jflesch)
 * Please try to maintain your contributions (fix bug reported by other users, etc).
 * [One change per commit](https://www.freshconsulting.com/atomic-commits/).
 * If you see a piece of code that doesn't follow these rules, feel free to make a cleanup commit to fix it. Please do not mix cleanups with other changes.

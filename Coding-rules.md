@@ -5,7 +5,7 @@
 * Your contribution must be maintainable: It must be clear enough that somebody else can maintain. If it is a complicated piece of code, please comment it as clearly as possible.
 * Your contribution must and will be reviewed (most likely by me, Jflesch)
 * Please try to maintain your contributions (fix bug reported by other users, etc).
-* [One change per commit](https://www.freshconsulting.com/atomic-commits/).
+* [Please try to have one change per commit](https://www.freshconsulting.com/atomic-commits/).
 * If you see a piece of code that doesn't follow these rules, feel free to make a cleanup commit to fix it. Please do not mix cleanups with other changes.
 * All commits goes to the branch 'develop'. I (Jflesch) will cherry-pick them in master or release branches if required.
 * If you add new dependencies, please update:

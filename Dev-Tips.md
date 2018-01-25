@@ -9,4 +9,4 @@ If you want to make changes, here are few things that can help you:
 2. "pep8" is your friend
 3. "pylint" is also your friend: $ cd src ; pylint --rcfile=../pylintrc \*
 
-I may forget to run pep8 and pylint myself, so you may get a lot of warnings. If you do get too many of them, please tell me, and I'll try to fix that ASAP (not on the branches 'testing' or 'stable').
+I may forget to run pep8 and pylint myself, so you may get a lot of warnings. If you do get too many of them, please tell me, and I'll try to fix that ASAP.

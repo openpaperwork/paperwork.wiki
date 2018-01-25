@@ -4,7 +4,7 @@
 * You must not break existing features. You're strongly encouraged to discuss the changes you want to make beforehand (on the bug tracker, the mailing-list or IRC).
 * Your contribution must be maintainable: It must be clear enough so that somebody else can maintain it. If it is a complicated piece of code, please comment it as clearly as possible.
 * Your contribution must and will be reviewed (most likely by me, Jflesch)
-* Please try to maintain your own contributions (fix bug reported by other users, etc).
+* Please try to maintain your own contributions (fix bug reported by other users regarding features you added, etc).
 * [Please try to have one change per commit](https://www.freshconsulting.com/atomic-commits/).
 * If you see a piece of code that doesn't follow these rules, feel free to make a cleanup commit to fix it. Please do not mix cleanups with other changes.
 * All commits go to the branch 'develop'. I (Jflesch) will cherry-pick them in master or release branches if required.

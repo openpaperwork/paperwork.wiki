@@ -7,4 +7,7 @@ Permanent branch:
 Semi-permanent branches:
 * release-xxxx : the next version of Paperwork, during its testing phase. No new feature is allowed. Only bugfixes, translations and documentation updates.
 
+Temporary branches:
+* wip-xxxx
+
 Bugfixes usually go in the branch develop before going in the branches release-xxx and master.

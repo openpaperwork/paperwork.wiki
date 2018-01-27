@@ -98,14 +98,6 @@ The following libraries and program must be packaged:
 New releases of Paperwork or any of its dependencies are announced on the mailing-list. If you decide to package Paperwork, please keep an eye on the mailing-list.
 
 
-### Web designer
-
-I (Jflesch) made the design of [openpaper.work](https://openpaper.work/). Let's face it .. it's ugly.
-So if you think you can do better, please, by all means, do ! :-)
-
-If you can update the [Django templates](https://github.com/openpaperwork/openpaper.work) yourself, it's even better.
-
-
 ### Sysadmin
 
 [Openpaper.work](https://openpaper.work) is hosted on a dedicated server. This server also updates each night the Flatpak repository.

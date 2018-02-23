@@ -24,7 +24,6 @@ Please write your emails **in English**.
 ### Bug trackers
 
 * [Paperwork's bug tracker](https://github.com/jflesch/paperwork/issues)
-* Paperwork-backend's bug tracker: Please use Paperwork's bug tracker
 * [Pyinsane's bug tracker](https://github.com/jflesch/pyinsane/issues)
 * [PyOCR's bug tracker](https://github.com/jflesch/pyocr/issues)
 * [Libpillowfight's bug tracker](https://github.com/jflesch/libpillowfight/issues)

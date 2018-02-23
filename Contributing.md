@@ -88,12 +88,11 @@ Maintainers:
 
 Paperwork intends to be as simple to use as possible. To make its installation as simple as possible, Paperwork must be packaged in GNU/Linux distributions (Flatpak is still to hard to use for my grandmother).
 
-The following libraries and program must be packaged:
+The following libraries and program should be packaged:
 - [PyOCR](https://github.com/openpaperwork/pyocr)
 - [Pyinsane](https://github.com/openpaperwork/pyinsane)
 - [Libpillowfight](https://github.com/openpaperwork/libpillowfight)
-- [Paperwork-backend](https://github.com/openpaperwork/paperwork-backend)
-- [Paperwork (GUI)](https://github.com/openpaperwork/paperwork)
+- [Paperwork](https://github.com/openpaperwork/paperwork)
 
 New releases of Paperwork or any of its dependencies are announced on the mailing-list. If you decide to package Paperwork, please keep an eye on the mailing-list.
 

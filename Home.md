@@ -22,7 +22,7 @@ You may also find information in Paperwork itself. There is an integrated manual
 * [Paperwork needs you !](wiki/Contributing)
 * [Translating](wiki/Translating)
 * [Coding rules](wiki/Coding-rules)
-* [Builds status](https://buildbot.openpaper.work/builders)
+* [Builds status](https://buildbot.openpaper.work/#/builders)
 * [Debug](wiki/Debug)
 * [Branches](wiki/Branches)
 * [Versioning](wiki/Versioning)

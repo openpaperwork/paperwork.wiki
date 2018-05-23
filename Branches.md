@@ -10,4 +10,4 @@ Semi-permanent branches:
 Temporary branches:
 * wip-xxxx
 
-Bugfixes usually go in the branch develop before going in the branches release-xxx and master.
+Bugfixes and other contributions usually go in the branch 'develop'. They may or may not be cherry-picked into the branches release-xxx and master.

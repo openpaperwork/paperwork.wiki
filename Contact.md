@@ -1,24 +1,9 @@
 Your problems or your questions may interest other people. Please, **do not contact me (Jflesch) by private message**. Please use the mailing-list or the bug tracker.
 
 
-### Mailing list
+### Forum
 
-Beware: By default, [Google groups set your subscription to "no email"](https://productforums.google.com/forum/#!topic/apps/3OUlPmzKCi8).
-
-You can sign up via the web at:
-*https://groups.google.com/forum/#!forum/paperwork-gui/join
-
-[paperwork-gui@googlegroups.com](https://groups.google.com/d/forum/paperwork-gui)
-
-To subscribe without a Google account, send an email to paperwork-gui+subscribe@googlegroups.com
-
-This is the place to go if:
-* you have any questions regarding Paperwork, Pyocr, or Pyinsane, etc
-* you want to discuss a new functionality for Paperwork, Pyocr or Pyinsane, etc
-* stay up-to-date regarding major changes on Paperwork (dependencies, etc)
-* get the release announcements first hand
-
-Please write your emails **in English**.
+https://forum.openpaper.work/
 
 
 ### Bug trackers
